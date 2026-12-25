@@ -1,9 +1,6 @@
 sounds
 
 : commuter train # SOUND
-: steam train chuffing # SOUND
-: steam train chugging sound # SOUND
-: steam train chugs # SOUND
 
 : drawbridge lowered: chains and pulleys unwinding # SOUND
 : small sailboat: manual wich cranking # SOUND

@@ -1,33 +1,34 @@
 
 ***
-jelly ~ {Br.} @ gelatin      = желе
-jelly @ jam                  = повидло, джем                   /// , ~ желеобразная масса
-jelly ~ {esp.} {Br.} @ aspic = студень
-jelly//jellyfish @ jellyfish = медуза
+jelly {Br.} @ gelatin       = желе
+jelly @ jam                 = повидло, джем                    /// , ~ желеобразная масса
+jelly {esp.} {Br.} @ aspic  = студень
+jelly/jellyfish @ jellyfish = медуза
 
 ***
-roulade @ music              = рулада                          # 14+
-roulade @ food               = рулет                           # 14+ /// (мясной, бисквитный и проч.)
+roulade @ music             = рулада                           # 14+
+roulade @ food              = рулет                            # 14+ /// (мясной, бисквитный и проч.)
 
 ***
-flute @ music                = флейта                          # 18+ /// , ~ реже: играть на флейте
-flute @ glass                = фужер                           # 18+ /// архит.: желобок, канелюра и др.
-fluyt/flute @ ship           = флейт %% голландское парусное судно # HISTORY+ # RARE+ # 18+
+flute @ music               = флейта                           # 18+ /// , ~ реже: играть на флейте
+flute @ glass               = фужер                            # 18+ /// архит.: желобок, канелюра и др.
+fluyt/flute @ ship          = флейт %% голландское парусное судно # HISTORY+ # RARE+ # 18+
 
 ***
-motif/motive                 = повторяющиеся идея, образ, ~ мотив ~ (в музыке) # 14+ /// (фр.) ///  ~ (в живописи, литературе) /// , ~ узор
-motive @ reason              = мотив, ~ повод, стимул          # 14+ /// (старофр.)
+motif/motive                = повторяющиеся идея, образ, ~ мотив ~ (в музыке) # 14+ /// (фр.) ///  ~ (в живописи, литературе) /// , ~ узор
+motive @ reason             = мотив, ~ повод, стимул           # 14+ /// (старофр.)
 
 ***
-avant-garde                  = авангард, авангардный ~ (в искусстве) # 14+
-vanguard                     = авангард ~ (в военном деле)     # 14+ /// # figurative ?
+avant-garde                 = авангард, авангардный ~ (в искусстве) # 14+
+vanguard                    = авангард ~ (в военном деле)      # 14+ /// # figurative ?
 
 ***
-spectacle                    = спектакль, представление, ~ зрелище
-spectacles @ glasses         = очки
-glasses @ eyeglasses         = очки
-glasses @ vessels            = стекла, стаканы, бокалы
-goggles                      = защитные очки
+spectacle                   = спектакль, представление, ~ зрелище
+spectacles @ glasses        = очки
+glasses @ eyeglasses        = очки
+glasses @ vessels           = стекла, стаканы, бокалы
+goggles                     = защитные очки
+
 
 
 

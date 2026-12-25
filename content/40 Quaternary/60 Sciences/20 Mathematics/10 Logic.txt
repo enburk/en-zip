@@ -1,7 +1,6 @@
 logic
 
 proposition  /// Latin
-contradictory
 
 ---
 relations @ logic
@@ -15,9 +14,4 @@ reflexive @ logic
 ---
 imply @ math /// French
 : A implies B %% A &eq;&gt; B
-
-===
-
-: Contrariwise, -- continued Tweedledee, -- if it was so, it might be; and if it were so, it would be;
-
 

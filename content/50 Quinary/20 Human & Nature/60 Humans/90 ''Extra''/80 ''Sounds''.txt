@@ -4,6 +4,7 @@ burp
 belch {n}{v}
 choke
 wheeze
+grumble
 
 ===
 
@@ -48,7 +49,9 @@ raucous laughter         # SOUND
 : short horror scream ~ followed by embarassed chuckles # SOUND
 : short scream ~ followed by embarassed chuckles # SOUND
 
+===
 
+: However, where local circumstances dictate an amount much less than what is stipulated above /// grumble
 
 
 

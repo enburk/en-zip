@@ -9,7 +9,7 @@ clique @ politics    = в политике: клика                          
 clique @ gang        = группировка, банда, шайка %% ''в особенности'' подростков # POLIT- # RARE- # 16+
 
 ***
-mason                = каменщик                                           # 14+
+mason @ bricklayer   = каменщик                                           # 14+
 Mason @ Freemason    = масон                                              # 14+
 
 ***
@@ -18,8 +18,10 @@ ace @ cards {n}      = туз                                                # 1
 ace @ tennis {n}     = в теннисе: эйс %% подача навылет                   # 14+
 
 ***
-chassis @ car %% plural: chassis = шасси транспорного средства                        # TECH- # 10+
+chassis @ car        = шасси транспорного средства                        # TECH- # 10+
 landing gear         = шасси летательного аппарата
+
+
 
 
 

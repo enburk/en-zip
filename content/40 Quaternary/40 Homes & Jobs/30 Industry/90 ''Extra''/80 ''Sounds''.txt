@@ -1,34 +1,29 @@
 sounds
 
-
 : metal beam drag # SOUND
 : dump gravel from wheelbarrow # SOUND
 : dump sand out of wheelbarrow # SOUND
 
-: digging into snow with effort # SOUND
-: digging with shovel in sand # SOUND
-
 : pull start # SOUND
-
 : cut wire snip # SOUND
 : rapid scissor snips # SOUND
-
-
-
-: blacksmith: filing and shaping horse shoes # SOUND
-: blacksmith: hammering on anvil # SOUND
-: blacksmith: hemmering metal # SOUND
-: carpentry, carpenter at work, hammering # SOUND
 
 : hammer drill: quick rev of motor # SOUND
 : hammer impact on rock # SOUND
 : ratchet wrench # SOUND
 
+===
+
+: digging into snow with effort # SOUND
+: digging with shovel in sand # SOUND
+
+: blacksmith: filing and shaping horse shoes # SOUND
+: blacksmith: hammering on anvil # SOUND
+: blacksmith: hammering metal # SOUND
+: carpentry, carpenter at work, hammering # SOUND
+
 : large old wood barn door rolling on pulleys on overhead track # SOUND
 : chains rattle # SOUND
-
-: pulley squeak # SOUND
-: old metal hand winch: rhythmic crancking squeaks & clanks # SOUND
 
 : air pressure purge # SOUND
 : hydraulic valves release air and steam # SOUND

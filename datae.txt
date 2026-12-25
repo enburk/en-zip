@@ -5594,11 +5594,11 @@ closing.mp3
 creak.mp3
 creakily.mp3
 creaking.mp3
+door locking [door lock][lock@door].mp3
 knock.mp3
 knocking.mp3
 latch @ door [].mp3
 latch @ door.mp3
-lock @ door.mp3
 prison cell [prison cell][jail cell].mp3
 shut [shut][shutting].mp3
 squeak.mp3
@@ -5695,6 +5695,8 @@ G Minor Harmonic [G].mp3
 G Minor Melodic [G].mp3
 G Sharp Minor Harmonic [G].mp3
 G Sharp Minor Melodic [G].mp3
+scale @ music ### 1.wav
+scale @ music ### 2.wav
 >>> ../datae\audio/courses
 >>> ../datae\audio\courses/{{100 irregular verbs}} ## uk
 >>> ../datae\audio\courses\{{100 irregular verbs}} ## uk/{{}}
@@ -24028,7 +24030,7 @@ Have another brandy-and-soda~! Or would you like hock-and-seltzer~!.ogg
 Have another brandy-and-soda~! Or would you like hock-and-seltzer~!.txt
 He atones for being occasionally somewhat overdressed by being always absolutely over-educated. [atones].ogg
 He had merely shot an arrow into the air. Had it hit the mark~!.ogg
-He is called Prince Charming.  Don't you like the name~! [Prince Charming] ## course-.ogg
+He is called Prince Charming. Don't you like the name~!.ogg
 He knew the precise psychological moment when to say nothing..ogg
 He looks as if he had been a sort of sailor; tattooed on both arms, and that kind of thing. [sailor].ogg
 He played with the idea and grew wilful.ogg
@@ -26556,7 +26558,7 @@ a sexicon ## =.wav
 A whistling sailor, a crowing hen, and a swearing woman.txt
 A whistling sailor, a crowing hen, and a swearing woman.wav
 bald-headed bastard ## =.wav
-heaux.wav
+heaux ## sic!.wav
 I know that sounds kind of dramatic. But, like, it’s important~!.wav
 Mm-hmm, girl, you’re right..wav
 Mx. [Mx] ## Case.wav
@@ -26664,48 +26666,186 @@ The rule of law~! Big fan..wav
 A cuneiform tablet from Iraq dating to around 3100 BCE is a record of quantities of beer provided to workers, as payment or a job perk..wav
 A large number of liqueur brands sold today have their roots as cures for cholera, dysentery, fevers, indigestion.txt
 A large number of liqueur brands sold today have their roots as cures for cholera, dysentery, fevers, indigestion.wav
+A late 1500s Chinese herbal text reports of a (likely mythological) practice of mellification in Arabic countries.txt
+A late 1500s Chinese herbal text reports of a (likely mythological) practice of mellification in Arabic countries.wav
 A spoonful of sugar added to a bitter-tasting medicine can transform it into a palatable liqueur..wav
 Alcohol is an analgesic and disinfectant..wav
+Another contemporary argument against the miasma theory was that in the summer of 1858.txt
+Another contemporary argument against the miasma theory was that in the summer of 1858.wav
+Artemisia absinthium (grand wormwood, or simply absinthe).txt
+Artemisia absinthium (grand wormwood, or simply absinthe).wav
 Blood is hot and wet, yellow bile is hot and dry, black bile is cold and dry.txt
 Blood is hot and wet, yellow bile is hot and dry, black bile is cold and dry.wav
+By distillation there can be extracted from wine or from its dregs, the vin ardent.txt
+By distillation there can be extracted from wine or from its dregs, the vin ardent.wav
 Campari is a brand of liqueur dating to 1860 with a secret recipe probably containing gentian.txt
 Campari is a brand of liqueur dating to 1860 with a secret recipe probably containing gentian.wav
+Constantine the African wrote that mumia “is a spice found in the sepulchers of the dead.txt
+Constantine the African wrote that mumia “is a spice found in the sepulchers of the dead.wav
 During US Prohibition, one could procure a prescription for medicinal whiskey or cognac.txt
 During US Prohibition, one could procure a prescription for medicinal whiskey or cognac.wav
+Even if the herb chü-sheng can make one live longer.txt
+Even if the herb chü-sheng can make one live longer.wav
 Favorite rum-mixer Coca-Cola has its origins in coca (as in cocaine) wine, once considered so good for you that it was endorsed by two popes..wav
 For tetanus, the physician was instructed to “grind wormwood.txt
 For tetanus, the physician was instructed to “grind wormwood.wav
+Fracastoro was the author of the 1530 classic Syphilis, or the French Disease, which was written in Latin rhyme..wav
 Fresh citrus juice makes for a nice Daiquiri and also contains the vitamin C necessary to stave off scurvy..wav
 Gin takes its name and flavor from a berry-shaped cone of a tree once used to ward off bubonic plague.txt
 Gin takes its name and flavor from a berry-shaped cone of a tree once used to ward off bubonic plague.wav
+He comments on how to use it as an emetic in a relatable piece of advice.txt
+He comments on how to use it as an emetic in a relatable piece of advice.wav
+However, where local circumstances dictate an amount much less than what is stipulated above.txt
+However, where local circumstances dictate an amount much less than what is stipulated above.wav
 If you need medicine, talk to your doctor. If you need a cocktail, see your local mixologist..wav
+In 1561 the book The Secrets of Lady Isabella Cortese was published by the eponymous alchemist.txt
+In 1561 the book The Secrets of Lady Isabella Cortese was published by the eponymous alchemist.wav
+In a 1993 book supposedly describing Thompson’s typical day, between midnight and 6..00 a.m..txt
+In a 1993 book supposedly describing Thompson’s typical day, between midnight and 6..00 a.m..wav
 In Ireland, the practice of giving blood donors a free pint of Guinness ended only in 2009..wav
 In what is known as the “drunken monkey” hypothesis.txt
 In what is known as the “drunken monkey” hypothesis.wav
-LEMONADE SHANDY recipe.txt
-LEMONADE SHANDY recipe.wav
+Initially an alcohol-based formula that was promoted as an all-purpose germicide.txt
+Initially an alcohol-based formula that was promoted as an all-purpose germicide.wav
+Italian Taddeo Alderotti (c. 1210–1295) wrote around 1280 of using wine distilled four times.txt
+Italian Taddeo Alderotti (c. 1210–1295) wrote around 1280 of using wine distilled four times.wav
+Juniper wood when burned is said to produce minimal visible smoke but is highly aromatic.txt
+Juniper wood when burned is said to produce minimal visible smoke but is highly aromatic.wav
 Modern scientific studies have proven alcohol’s antimicrobial properties.txt
 Modern scientific studies have proven alcohol’s antimicrobial properties.wav
-NEGRONI recipe.txt
-NEGRONI recipe.wav
+Modern-day scientists have shown that ethyl alcohol, or ethanol, the kind we like to drink, is a compound with a polar end.txt
+Modern-day scientists have shown that ethyl alcohol, or ethanol, the kind we like to drink, is a compound with a polar end.wav
 Old men must not eat much of starches, or cheese, or hard-boiled eggs, or snails.txt
 Old men must not eat much of starches, or cheese, or hard-boiled eggs, or snails.wav
+One physician, John Colle, had a different opinion on protecting yourself from miasma-based plague.txt
+One physician, John Colle, had a different opinion on protecting yourself from miasma-based plague.wav
+One rather ridiculous abstract cure was the weapons salve, or “powder of sympathy.”.txt
+One rather ridiculous abstract cure was the weapons salve, or “powder of sympathy.”.wav
 Only relatively recently have alcohol and medicine became uncoupled.txt
 Only relatively recently have alcohol and medicine became uncoupled.wav
+Other cures for epilepsy included various preparations of powdered skull, heart of a wolf, frog’s liver, vulture’s liver.txt
+Other cures for epilepsy included various preparations of powdered skull, heart of a wolf, frog’s liver, vulture’s liver.wav
+Pliny wrote about wormwood wine in the first century of the Common Era, in addition to other flavored “artificial” wines, as he called them..wav
+Pontica can be the dominant wormwood used in vermouth.txt
+Pontica can be the dominant wormwood used in vermouth.wav
+Pérignon did not invent champagne, but other monks may have.. the oldest recorded sparkling wine.txt
+Pérignon did not invent champagne, but other monks may have.. the oldest recorded sparkling wine.wav
+>>> ../datae\audiobooks--\Camper English - Doctors and Distillers ## us {{Joanna Carpenter}}/recipes
+AIRMAIL recepi.txt
+AIRMAIL recepi.wav
+ALASKA recipe.txt
+ALASKA recipe.wav
+BAMBOO recipe.txt
+BAMBOO recipe.wav
+BLACK VELVET recipe.txt
+BLACK VELVET recipe.wav
+CHRYSANTHEMUM recipe.txt
+CHRYSANTHEMUM recipe.wav
+ESPRESSO MARTINI recipe.txt
+ESPRESSO MARTINI recipe.wav
+GARDEN COOLER recepi.txt
+GARDEN COOLER recepi.wav
+GIN RICKEY recipe.txt
+GIN RICKEY recipe.wav
+GOLD RUSH recipe.txt
+GOLD RUSH recipe.wav
+GREEN BEAST recipe.txt
+GREEN BEAST recipe.wav
+LEMONADE SHANDY recipe.txt
+LEMONADE SHANDY recipe.wav
+MICHELADA recipe.txt
+MICHELADA recipe.wav
+MIMOSA recipe.txt
+MIMOSA recipe.wav
+NEGRONI recipe.txt
+NEGRONI recipe.wav
+PRESBYTERIAN recipe.txt
+PRESBYTERIAN recipe.wav
+RANCH WATER recipe.txt
+RANCH WATER recipe.wav
+SALTY DOG recipe.txt
+SALTY DOG recipe.wav
 SANGRIA recipe.txt
 SANGRIA recipe.wav
+SNAKEBITE recipe.txt
+SNAKEBITE recipe.wav
+SOUTH LONDON recipe.txt
+SOUTH LONDON recipe.wav
+The Golden Slipper. To make it (and best of luck to you if you do).txt
+The Golden Slipper. To make it (and best of luck to you if you do).wav
+THE LAST WORD recipe.txt
+THE LAST WORD recipe.wav
+VERT CHAUD recipe.txt
+VERT CHAUD recipe.wav
+VIEUX CARRÉ recipe.txt
+VIEUX CARRÉ recipe.wav
+VODKA SODA recipe.txt
+VODKA SODA recipe.wav
+WINE SPRITZER recipe.txt
+WINE SPRITZER recipe.wav
+Saint Benedict’s rules dictated a life of prayer, study, and manual labor; meals eaten in silence.txt
+Saint Benedict’s rules dictated a life of prayer, study, and manual labor; meals eaten in silence.wav
+Skulls and “skull moss”—that is, lichens or moss growing on skulls—were also frequently used in corpse medicine.txt
+Skulls and “skull moss”—that is, lichens or moss growing on skulls—were also frequently used in corpse medicine.wav
 Subtractive measures involved rebalancing the humors by means of bloodletting.txt
 Subtractive measures involved rebalancing the humors by means of bloodletting.wav
+Surviving texts from this era describe many of the basic laboratory processes used in alchemy.txt
+Surviving texts from this era describe many of the basic laboratory processes used in alchemy.wav
 Take a black grape, the inside of a sweet pomegranate, crush.txt
 Take a black grape, the inside of a sweet pomegranate, crush.wav
+The alchemists threw everything into the still. Wine, milk, eggs, urine, blood, cheese.txt
+The alchemists threw everything into the still. Wine, milk, eggs, urine, blood, cheese.wav
+The confectioners in Turin also serve liqueurs (the famous vermouth, a Turinese creation).txt
+The confectioners in Turin also serve liqueurs (the famous vermouth, a Turinese creation).wav
 The Ebers papyrus, a scroll acquired by a German Egyptologist in 1873.txt
 The Ebers papyrus, a scroll acquired by a German Egyptologist in 1873.wav
+The monks produce dubbels, tripels, and quadrupels, each with successively higher alcohol content.txt
+The monks produce dubbels, tripels, and quadrupels, each with successively higher alcohol content.wav
+The product we know today as Green Chartreuse was developed by the monks as a “table elixir”.txt
+The product we know today as Green Chartreuse was developed by the monks as a “table elixir”.wav
+The Trotula contained many recipes that used herbs infused into (undistilled) wine. It also contained this advice.txt
+The Trotula contained many recipes that used herbs infused into (undistilled) wine. It also contained this advice.wav
+There were different types of mineral springs.. wells would provide healing waters to drink.txt
+There were different types of mineral springs.. wells would provide healing waters to drink.wav
 These botanical medicines were prescribed to be taken in different kinds of beer.txt
 These botanical medicines were prescribed to be taken in different kinds of beer.wav
+This liquid was called “aqua ardens” (fire or burning water) or “aqua flamens” (flaming water).txt
+This liquid was called “aqua ardens” (fire or burning water) or “aqua flamens” (flaming water).wav
+To this day the Elixir Vegetal is sold in pharmacies in France, where it is packaged in a small round bottle.txt
+To this day the Elixir Vegetal is sold in pharmacies in France, where it is packaged in a small round bottle.wav
+We can see this in absinthe’s “louche effect” wherein it turns cloudy when water is added.txt
+We can see this in absinthe’s “louche effect” wherein it turns cloudy when water is added.wav
+We read that monks should not drink wine at all, but since the monks of our day cannot be convinced of this.txt
+We read that monks should not drink wine at all, but since the monks of our day cannot be convinced of this.wav
+Wormwood wines were popular during Roman times, recommended medicinally and sometimes recreationally..wav
 >>> ../datae\audiobooks--\Camper English - Doctors and Distillers ## us {{Joanna Carpenter}}/{{}}
+A little bit is great, but too much is terrible..wav
+a mother’s little helper.wav
+Buckfast ## sic!.wav
+Chartreuse.wav
 fermentation.wav
+Hops preserve beer, and make it more wholesome, and better tasted; and render it diuretic.txt
+Hops preserve beer, and make it more wholesome, and better tasted; and render it diuretic.wav
+I have removed life, for life is the germ, and the germ is life. {{Louis Pasteur}}.wav
+In all things there is a poison, and there is nothing without a poison.txt
+In all things there is a poison, and there is nothing without a poison.wav
+In the 1950s, Chartreuse was advertised as a way to soothe car sickness..wav
+It is so famous a beverage that the greenish-yellow color chartreuse is named after the liqueur, not the other way around..wav
+Lead was gold that suffered from leprosy, some writers proposed, and it could be cured with the philosopher’s stone..wav
 Men who have been intoxicated with wine fall down face foremost.txt
 Men who have been intoxicated with wine fall down face foremost.wav
+monks.wav
+mummy.wav
+Paracelsus.wav
+pharmacopoeias.wav
+roasted coffee beans.wav
+sauerkraut.wav
+science.wav
+the Black Death.wav
+The Schola Medica Salernitana.wav
+vermouth.wav
+“People may say what they like about the decay of Christianity; the religion that produced Green Chartreuse can never really die.”.txt
+“People may say what they like about the decay of Christianity; the religion that produced Green Chartreuse can never really die.”.wav
 >>> ../datae\audiobooks--/Clea Simon - Parrots Prove Deadly ## us {{Tavia Gilbert}}
 !credit.txt
 >>> ../datae\audiobooks--\Clea Simon - Parrots Prove Deadly ## us {{Tavia Gilbert}}/{{}}
@@ -28370,6 +28510,7 @@ Three to four ''dear dear dear'' notes of the {greater {yellowlegs}}..ogg
 Hurry along, Mother. This woman looks like a Nazi commandant. She may strike us..wav
 I consider the trumpet a good investment.txt
 I consider the trumpet a good investment.wav
+I don't believe that my particular body structure is easily adaptable to that type of device..wav
 I hate to disappoint you, sir, but I am afraid that the salary is not adequate.txt
 I hate to disappoint you, sir, but I am afraid that the salary is not adequate.wav
 Outside, Mrs. Reilly took her son's arm for support, but, as much as they tried, they moved forward very slowly.txt
@@ -28378,9 +28519,13 @@ The pay is twenty dollars a week.txt
 The pay is twenty dollars a week.wav
 >>> ../datae\audiobooks--\John Kennedy Toole - A Confederacy of Dunces {{Barrett Whitener}}/{{}}
 Blue~! I am afraid that I never feel blue..wav
+Business stinks..wav
+Give it a try!.wav
 I shall have a coffee, Chicory coffee with boiled milk..wav
+In comes the good air. Out goes the bad air. In comes the good air..wav
 Is that all~!.wav
 That is certainly far below the wage that I had expected..wav
+This will never do. I feel quite uncomfortable..wav
 When a true genius appears in the world, you may know him by this sign, that the dunces are all in confederacy against him..txt
 When a true genius appears in the world, you may know him by this sign, that the dunces are all in confederacy against him..wav
 Where you bought these nice wine cakes, lady~! They're nice and juicy..wav
@@ -31167,8 +31312,8 @@ grinder ### [GrinderPepper 6020_97_4].wav
 >>> ../datae\audiohero {{$audiohero.com}}\## sound ### various\industy-tools/hammer
 a hammer drives a nail ### in_hammer_hammering_01_hpx.wav
 blacksmith.. filing and shaping horse shoes ## crop 0-7.5 ### HorseShoesFilingSh EE155401.wav
+blacksmith.. hammering metal ## crop 12-19 ### BlacksmithAmbience_DIGIE01-66.wav
 blacksmith.. hammering on anvil ## crop 0-10 ### AnvilBlacksmith IN18_01.wav
-blacksmith.. hemmering metal ## crop 12-19 ### BlacksmithAmbience_DIGIE01-66.wav
 broke ### Sledgehammer-Hit-Television_GLAS1563.wav
 hammer drill.. quick rev of motor ### DrillHammer 6012_46_2.wav
 hammer impact on rock ### HAMMER-ROCK_GEN-HDF-13975.wav
@@ -33911,7 +34056,11 @@ Lucie [inward exaltation][absorption@emo][absorbed@emo][trance@emo] ## date 1915
 >>> ../datae\fineart abc {{$$}}/Bettannier {{Albert Bettannier}}
 The Black Stain ({Alsace-Lorraine}) [revanchism] ## qrop l5 r22 ## date 1887.jpg
 >>> ../datae\fineart abc {{$$}}/Blake {{William Blake}}
+Behemoth and Leviathan [Behemoth][behemoth] ## date 1825 ## crop l1 t1 r1 b1 ## qrop l1 t30 r1 b1.jpg
 The Ancient of Days [Ancient of Days][demiurge] ## crop r1 ## date 1794 ## qrop l1 t9 r1 b18.jpg
+>>> ../datae\fineart abc {{$$}}/Blondel {{Merry-Joseph Blondel}}
+Richard the Lionheart [Richard][Richard I][Lionheart][king@royal] ## qrop t2 b32.jpg
+The fall of Icarus [Icarian fall][Icarian] ## date 1819 ## qrop qb.jpg
 >>> ../datae\fineart abc {{$$}}/Boldini {{Giovanni Boldini}}
 Count Robert de Montesquiou [Montesquiou][dandy@person] ## date 1897 ## qrop t8 b21.jpg
 >>> ../datae\fineart abc {{$$}}/Bosch {{Hieronymus Bosch}}
@@ -33940,7 +34089,7 @@ The Secret [love child][love-child][nosy][pry] ## date 1876 ## qrop t12 b13.jpg
 The _Madonna of the Roses [Madonna] ## date 1903 ## qrop t4 b27.jpg
 The _Virgin of the Lilies [Virgin] ## date 1899.jpg
 The _Virgin Of {Consolation} ## date 1875.jpeg
-Young Girl Defending herself against _Cupid [defenseless@state][defenselessly][defenselessness@state] ## date 1880 ## qrop t16 b6.jpg
+Young Girl Defending herself against _Cupid [defenseless@state][defenselessly][defenselessness@state] ## date 1880 ## qrop t18 b13.jpg
 >>> ../datae\fineart abc {{$$}}/Boulanger {{Gustave Boulanger}}
 A Summer Repast at the House of Lucullus (detail) [sistrum].jpg
 >>> ../datae\fineart abc {{$$}}/Brassington {{Pat Brassington}}
@@ -33964,9 +34113,10 @@ An Argument In The Corridors Of The Opera [argument@quarrel] ## date 1889 ## qro
 At the Graffard Meeting Hall ## date 1884 ## qrop l14 r10.jpg
 At the Graffard Meeting Hall ## date 1884 ## qrop l14 r10.txt
 Le Cafe de Paris [cancan] ## qrop t23 b15.jpg
+The Private Concert [salon@literature] ## qrop qr.jpg
 The Swordswoman [swordswoman] ## qrop l16 r10.jpg
 >>> ../datae\fineart abc {{$$}}/Cabanel {{Alexandre Cabanel}}
-Swedish soprano Christine Nilsson as Pandora [Nilsson] ## date 1873 ## crop l1 r2 b1.jpg
+Swedish soprano Christine Nilsson as Pandora [Nilsson][Christine] ## date 1873 ## crop l1 r2 b1.jpg
 Swedish soprano Christine Nilsson as _Pandora [Pandora][Pandora's box] ## date 1873 ## crop l1 r2 b1 ## qrop l1 t16 r2 b15.jpg
 >>> ../datae\fineart abc {{$$}}/Caillebotte {{Gustave Caillebotte}}
 litterateur ## qrop l8 r12 ## qropt! {{Gustave Caillebotte, 1885 $$}} ### Portrait of a Man Writing in His Study.jpg
@@ -33974,6 +34124,9 @@ litterateur ## qrop l8 r12 ## qropt! {{Gustave Caillebotte, 1885 $$}} ### Portra
 Apples and Cherries %% Oil on canvas [photo-realism][photorealism][photorealistic][hyperrealism][hyperrealistic].jpg
 Peaches %% Oil on canvas [photo-realism][photorealism][photorealistic][hyperrealism][hyperrealistic].jpg
 Trilogy %% Oil on canvas [photo-realism][photorealism][photorealistic][hyperrealism][hyperrealistic][Coke][Coca-Cola] ## qrop l16 r13.jpg
+>>> ../datae\fineart abc {{$$}}/Carbone {{Giovanni Bernardo Carbone}}
+bishop @ religion.jpg
+_Virgin with Child Surrounded by Saints.jpg
 >>> ../datae\fineart abc {{$$}}/Carnochan {{Brigitte Carnochan}}
 magnolia ## date 1996 ## qrop q.jpg
 white {clematis}.jpg
@@ -34010,6 +34163,8 @@ The Blinded _Samson [Samson] ## date 1912.jpg
 Archeological Reminiscence of _Millet's Angels [Reminiscence][reminiscence] ## date 1935 ## crop l1 t1 r1 ## qrop l8 t1 r16.jpg
 One Second Before Awakening.jpg
 One Second Before Awakening.txt
+>>> ../datae\fineart def {{$$}}/David {{Jacques-Louis David}}
+The Coronation of _Napoleon [coronation] ## qrop l32 t7 r18 b17.jpg
 >>> ../datae\fineart def {{$$}}/Degas {{Edgar Degas}}
 Ballet master Jules Perrot [ballet master] ## date 1875 ## noqrop.jpg
 >>> ../datae\fineart def {{$$}}/Delacroix {{Eugene Delacroix}}
@@ -34031,7 +34186,7 @@ Zouaves at the Malakoff [Zouave][Zouaves] ## date 1856 ## qrop qb.jpg
 Destruction of Leviathan [Leviathan][leviathan] ## qrop t4 b16 {{Gustave Doré, 1865 $$}}.png
 fallen angel %% Illustration for John Milton’s ''Paradise Lost'' ## date 1866 ## crop l1 t1 r1 b2 ## qrop l1 t1 r1 b22.jpg
 New Jerusalem.png
-_Satan ## qrop qb {{Gustave Doré, c. 1866}} ### Depiction of Satan, a central figure in John Milton's Paradise Lost.jpg
+_Satan [Satan] ## qrop qb {{Gustave Doré, c. 1866}} ### Depiction of Satan, a central figure in John Milton's Paradise Lost.jpg
 >>> ../datae\fineart def {{$$}}/Draper {{Herbert James Draper}}
 The Golden Fleece ## qrop l11 r29 b2.jpg
 The Golden Fleece ## qrop l11 r29 b2.txt
@@ -34046,7 +34201,7 @@ Marcel Duchamp moulé vif [Duchamp] ## date 1967.jpg
 >>> ../datae\fineart def {{$$}}/Dyck {{Anthony van Dyck}}
 Charles I %% In Three Positions [Charles] ## date 1635 ## crop l1 t1 r1 b1 ## qrop l7 t1 r11 b1.jpg
 Marchesa Durazzo [marchesa].jpg
-The Abbe Scaglia Adoring the Virgin and Child [donor portrait][votive portrait] ## date 1634-35 ## qrop ql.jpg
+The Abbe Scaglia Adoring the Virgin and Child %% donor portrait [donor portrait][votive portrait][donor@portrait] ## date 1634-35 ## qrop ql.jpg
 >>> ../datae\fineart def {{$$}}/Eakins {{Thomas Eakins}}
 The Agnew Clinic [surgery] ## 14+ ## date 1889 ## qrop l21 r6 ## qropt!.jpg
 >>> ../datae\fineart def {{$$}}/Edulesco {{Mona Edulesco}}
@@ -34057,7 +34212,7 @@ red wine.jpg
 >>> ../datae\fineart def {{$$}}/Eisenhut {{Franz Eisenhut}}
 Reclining Odalisque [Odalisque][odalisque] ## date 1892 ## crop l2 r1 ## qrop l8 t1 r14.jpg
 >>> ../datae\fineart def {{$$}}/El Greco {{El Greco}}
-St. Veronica [Veil of Veronica][veronica@religion].png
+St. Veronica [Veil of Veronica][veronica@religion] ## qrop t6 r1 b11.png
 >>> ../datae\fineart def {{$$}}/Ensor {{James Ensor}}
 Masks Confronting Death [confronting] ## date 1888.jpg
 Still Life with Masks.jpg
@@ -34121,7 +34276,7 @@ Vsevolod Meyerhold [Meyerhold][symbolism][symbolist] ## date 1916 ## qrop qt.jpg
 Benedictine Monk with Wine at Breakfast [Benedictine].jpg
 Falstaff ## date 1906.jpg
 Falstaff ## date 1906.jpg.uid-zps
-Mephisto [cunning][schadenfreude] ## date 1895 ## qrop t3 b16.jpg
+Mephisto [Mephistopheles][cunning][guile][schadenfreude] ## date 1895 ## qrop t3 b16.jpg
 >>> ../datae\fineart gh {{$$}}/Gudiol {{Montserrat Gudiol}}
 Lovers [lovers].jpg
 Saint Georgina Slays the Dragon [Georgina] ## date 1974.jpg
@@ -34200,6 +34355,9 @@ Portrait of Empress Maria Feodorovna [empress] ## date 1882 ## qrop t6 b9.jpg
 Moonlit Night on the Dnieper [moonlit][moonlight] ## date 1880 ## qrop l9 r18.jpg
 >>> ../datae\fineart ijkl {{$$}}/Kupka {{Frantisek Kupka}}
 The Yellow Scale [aplomb][yellow][color scale][self-assured][nonchalant] ## qrop t2 b5 ## date 1907.jpg
+>>> ../datae\fineart ijkl {{$$}}/La Tour {{Georges de La Tour}}
+The Fortune Teller [fortune teller] ## qrop l22 b3.jpg
+The Fortune Teller [pickpocket][pickpocketing] ## qrop ql.jpg
 >>> ../datae\fineart ijkl {{$$}}/Lebedev {{Klavdy Lebedev}}
 Assembly of Peter I [assembly@gathering] ## qrop qb.jpg
 >>> ../datae\fineart ijkl {{$$}}/Leighton {{Edmund Blair Leighton}}
@@ -34255,12 +34413,22 @@ Sprat in tomato sauce [Sovietesque] ### 1.jpg
 Sprat in tomato sauce [Sovietesque] ### 2.jpg
 >>> ../datae\fineart mn {{$$}}/Mendham {{Robert Mendham}}
 The Town Crier [town crier].jpg
+>>> ../datae\fineart mn {{$$}}/Menzel {{Adolph von Menzel}}
+Coronation of _Wilhelm I [pomp] ## date 1865 ## qrop l12 t21 r33 b9 ## crop l3 r2.jpg
+Coronation of _Wilhelm I [Wilhelm][Wilhelm I] ## date 1865 ## noqrop ## crop l1 r1.jpg
+Corpus Christi Procession in Hofgastein [Corpus Christi] ## date 1880.jpg
+The Supper at the Ball [high society] ## date 1878 ## qrop qr.jpg
 >>> ../datae\fineart mn {{$$}}/Michelangelo {{Michelangelo}}
 The Prophet Jeremiah [Jeremiah][rumination@emo][ruminant@emo][cogitation].jpg
 >>> ../datae\fineart mn {{$$}}/Millais {{John Everett Millais}}
 >>> ../datae\fineart mn {{$$}}/Miola {{Camillo Miola}}
 The Oracle at Delphi [Oracle of Delphi][Delphic oracle][Delphic][oracle] ## date 1880 ## crop l2 ## qrop l5 r12.jpg
 The Oracle at Delphi [Pythia] ## date 1880 ## crop l16 t14 r49 b44.jpg
+>>> ../datae\fineart mn {{$$}}/Modigliani {{Amedeo Modigliani}}
+Woman in a Blue Dress [brunet@black][brunette@black] ## qrop qt.jpg
+Young Brunette with a Fringe [brunet@brown][brunette@brown] ## crop t1 ## qrop t4 b26.jpg
+>>> ../datae\fineart mn {{$$}}/Monvel {{Maurice Boutet de Monvel}}
+The Apotheosis of the Scoundrel %% or the Triumph of Robert Macaire [scoundrel].jpg
 >>> ../datae\fineart mn {{$$}}/Moore {{Albert Moore}}
 A Revery [revery][reverie] ## date 1892 ## qrop qt.jpg
 >>> ../datae\fineart mn {{$$}}/Moreau {{Gustave Moreau}}
@@ -34285,7 +34453,12 @@ The Scream [scream][horror][horrified] ## date 1895 ## qrop t18 b4.jpg
 The Assumption of the Virgin [Assumption] ## date 1670 ## qrop qt.jpg
 >>> ../datae\fineart mn {{$$}}/Neel {{Alice Neel}}
 Randall in Extremis [in extremis][deranged@emo][angst][angstful] ## date 1960 ## qrop qt ## qropt!.jpg
+>>> ../datae\fineart mn {{$$}}/Nicol {{John Watson Nicol}}
+jester [snide] ## qrop t12 b19.jpg
+On the allert [alert] ## date 1876 ## qrop t20 b13.jpg
+The Bottom of the Punch Bowl [punch bowl][drain to the dregs@literal] ## date 1879 ## qrop t18 r30 b37.jpg
 >>> ../datae\fineart mn {{$$}}/Nizovtsev {{Victor Nizovtsev}}
+jester ## qrop t10 b9.jpg
 mermaid ## crop l1 b1 ## qrop l1 t23 b3.jpg
 Red Don Quixote [Don Quixote] ## noqrop.jpg
 >>> ../datae\fineart mn {{$$}}/Nolde {{Emil Nolde}}
@@ -34354,6 +34527,7 @@ Portrait of {Igor Stravinsky} [Igor][Stravinsky] ## date 1920.png
 Study for Man with Goat [petrifying] ## date 1943.jpg
 The Absinthe Drinker [drinker][absinth][absinthe][absinthism][absinthismic] ## date 1901 ## qrop t5 b4 ## noqrop.jpg
 The Blind Man's Meal [blind] ## date 1903.jpg
+The Soler Family [family] ## date 1903.jpg
 The Tragedy [tragedy@event][grief@emo][grieve@emo] ## date 1903 ## qrop t5 b8 ## qropt! ## noqrop.jpg
 Tumblers (Mother and Son) [tumblers] ## date 1905.jpg
 Untitled [minimalism][minimalistic] ## date 1960 ## qropt! ## qrop r8.png
@@ -34395,14 +34569,19 @@ Nude Seated on a Sofa ## date 1876 ## qropt!.jpg
 Paul Cézanne [postimpressionist][Cézannian][Cézanne] ## date 1880 ### father of Post-impressionism.jpg
 Portrait of Lucie Berard (Little Girl in a White Apron) [Berard][red hair] ## date 1884 ## qrop qt.jpg
 >>> ../datae\fineart opqr {{$$}}/Repin {{Ilya Repin}}
+Cossacks Are Writing a Letter to the Turkish Sultan [Cossacks][Cossack][cossacks][cossack][mocking].jpg
 Deserter ## date 1917 ## qrop t5 b17.jpg
 Deserter ## date 1917 ## qrop t5 b17.txt
 Dmitri Mendeleev [Mendeleev][chemist@chemistry][robe@academic] ## date 1885 ## qrop t11 b9.jpg
+Ivan the Terrible and His Son Ivan %% on 16 November 1581 [Ivan the Terrible][terriblenesses].jpg
 Portrait of members of State Council [inform] ## qrop l1 t5 r1 b23 ## date 1903 ### Goremykin and Gerard.jpg
 Portrait of the Composer Alexander Glazunov [phlegmatic] ## qrop t7 b24 ## qropt!.jpg
 Portrait of the composer Modest Mussorgsky [lucid@sane] ## date 1881 ## qrop t11 b13.jpg
 >>> ../datae\fineart opqr {{$$}}/Ribera {{Jusepe de Ribera}}
 Virgin and Child [Virgin][Child] ## date c. 1646.jpeg
+>>> ../datae\fineart opqr {{$$}}/Rivera {{Diego Rivera}}
+_Ford Motor Workers [worker@job][workers] ## date 1932 ## qrop ql ### 1.jpg
+_Ford Motor Workers [worker@job][workers] ## date 1932 ## qrop qr ### 2.jpg
 >>> ../datae\fineart opqr {{$$}}/Roerich {{Nicholas Roerich}}
 Guests from Overseas [Vikings][Varangians] ## qrop ql ## date 1901.jpg
 >>> ../datae\fineart opqr {{$$}}/Rossetti {{Dante Gabriel Rossetti}}
@@ -34449,6 +34628,8 @@ The {fight} of the {fighters} ## date 2003.jpg
 History of Diseases [doctor@medical][medical history][resigned helplessness][cognitive overload] ## qrop l10 r13 ## qropt!.jpg
 >>> ../datae\fineart s-z {{$$}}/Siemiradzki {{Henryk Siemiradzki}}
 Prince Alexander Nevsky Receiving Papal Legates [legate][papal legate][papal legates] ## date c.1870 ## crop l1 b1 ## qrop l12 t14 b6.jpg
+>>> ../datae\fineart s-z {{$$}}/Signol {{Émile Signol}}
+The Madness of the Bride of Lammermoor [madness][terror@emo][terrified@emo] ## date 1850 ## crop t1 ## qrop t11 b19.jpg
 >>> ../datae\fineart s-z {{$$}}/Soltau {{Otto Soltau}}
 Philosopher [philosopher][detachment@emo][detached@emo] ## qrop l22 r12 ## date 1911 ## qropt!.jpg
 >>> ../datae\fineart s-z {{$$}}/Stresor {{Henri Stresor}}
@@ -34464,13 +34645,19 @@ The Weather Dancer Dream [Blackfoot][shaman] ## qrop qt.jpg
 >>> ../datae\fineart s-z {{$$}}/Tiepolo {{Giambattista Tiepolo}}
 Antonio Riccobono [historian] ## date 1743-45.jpg
 Immaculate Conception ## date 1767–69 ## qrop t3 r3 b46.jpg
-The Triumph of Virtue and Nobility Over Ignorance [allegory@art][rococo] ## date c. 1740-50 ## noqrop.jpg
+The Triumph of Virtue and Nobility Over Ignorance [allegory@art][rococo] ## date c. 1740-50 ## noqrop ## qrop l9 r11.jpg
+>>> ../datae\fineart s-z {{$$}}/Tintoretto {{Tintoretto}}
+The Fall of Phaeton [Phaeton][Phaëthon].jpg
 >>> ../datae\fineart s-z {{$$}}/Tissot {{James Tissot}}
 Too Early [unease][awkwardness] ## date 1873 ## noqrop.jpg
 What Our Loard Saw From The Cross [viewpoint] ## date ca. 1890.jpg
 _Pilates Forum [forum] ## qrop l8 r32.jpg
 >>> ../datae\fineart s-z {{$$}}/Titian {{Titian}}
 Portrait of Doge Andrea Gritti [doge] ## date 1545 ## crop l1 t2 ## qrop l1 t2 b23.jpg
+>>> ../datae\fineart s-z {{$$}}/van Dyck {{Anthony van Dyck}}
+Frederick Henry, Prince of _Orange [Prince of Orange][nobleman].jpg
+>>> ../datae\fineart s-z {{$$}}/van Eyck {{Jan van Eyck}}
+The Fall of Phaeton [Phaeton][Phaëthon].jpg
 >>> ../datae\fineart s-z {{$$}}/van Gogh {{Vincent van Gogh}}
 Blossoming Almond Tree [almond tree] ## date 1890.jpg
 Portrait of Dr. Gachet ## qrop t2 b14.jpg
@@ -34537,6 +34724,8 @@ Polyphemus, the Cyclops [Polyphemus][Cyclops][Cyclopes] ## qrop t8 b7 ## qropt! 
 >>> ../datae/fineart {{$$}}
 café [cafe] ## qrop l10 r19 {{BilykArt}}.jpg
 Cobalt Lights [cobalt blue] ## qrop qb {{Alan Braidwood}}.jpg
+comfort @ pleasure ## qrop t19 r1 b15.jpg
+Esmeralda and Phoebus [assassin][assassination] ## date 1833 {{Auguste Couder}}.jpg
 Family Doctor [medicinal] ## qrop l4 {{Grant Wood, 1940 $$}}.jpg
 gas cylinders [gas cylinder][cylinder@gas] {{Igor Varnavskiy}}.jpg
 golden spiral ## qrop qr {{Sarah Grubb}}.jpg
@@ -34570,6 +34759,7 @@ Calliope, muse of epic poetry [Calliope] ## qrop q.jpg
 Erato on an antique fresco from Pompeii [Erato][Muse] ## qrop t15 b18.jpg
 Helios as the Personification of Midday [Helios] ## date 1765 ## qrop q {{Anton Raphael Mengs}}.jpg
 Midnight Fairy [fairy@mythical] ## qrop t3 b19 {{Sofia Goldberg}}.jpg
+Narcissus on a Pompeian fresco [Narcissus].jpg
 Nemesis [Nemesis] ## date 1837 {{Alfred Rethel}}.jpg
 Nicaea icon [Nicaea][Orthodox] ## qrop qt {{$$}}.jpg
 Oceanid ## noqrop {{Jan Toorop, c.1893 $$}}.jpg
@@ -34585,6 +34775,7 @@ Camel Attitude [camel] ## crop t1 ## noqrop {{Deborah Naves}} ### jay-z-camel.jp
 deadfall [deadwood] {{Nicholas Blowers}} ### Downfall, 2011.jpg
 Emerald Waves [emerald@color].jpg
 hand-carved wooden king cobra [hand-carved][carved][carving@art][king cobra][spread hood] ## qrop t6 b16.jpg
+landscapes [landscape@art] ## qrop t5 b20.jpg
 Ode to Iris [iris@flower] {{Debby Rose}}.jpg
 ostrich @ bird ## qropt! ## qrop qt {{Marilyn McNish}}.jpg
 rogue wave ## crop r7 ## qrop l22 r11 {{Katsushika Hokusai, ca. 1829–1833 $$}}.jpg
@@ -34600,6 +34791,7 @@ artist ## qrop qt.jpg
 Auld Lads drinking pints of stout in Baily's Corner [auld lads][auld][lads][camaraderie@emo][affinity@emo] {{PixieARTist}}.jpg
 babysitter {{Clinton Odhiambo}}.jpg
 bishop @ religion.jpg
+Brotherhood Of Mankind %% Painted Masonic Apron [Masonic lodge][Masonic][masonic] ## qrop q {{Ari Roussimoff}}.jpg
 carve the slopes [alpine skiing][carve@skiing] {{Irene Gendelman}}.jpg
 courage ## qrop l8 r14 {{Marcin Mikołajczak}}.jpg
 Crybaby Drinking [crybaby@emo].png.uid-zps
@@ -34625,19 +34817,25 @@ pince-nez ## qrop qt {{''A Hermit'', Gerard Dou, 1664 $$}}.jpg
 pince-nez ## qrop qt {{Juan van der Hamen, 1600s $$}} Quevedo_(copia_de_Velázquez).jpg
 >>> ../datae\fineart {{$$}}\people/portraits
 Ada Lovelace at age 20 [Ada Lovelace][Ada@name][Lovelace] ## crop l4 t3 r4 b4 ## qrop l4 t8 r4 b17 {{$$}}.jpg
+Admiral _Nelson [Admiral][admiral] ## date 1799 ## crop r1 ## qrop l1 t3 r1 b16 {{Lemuel Francis Abbott}}.jpg
 Andrei of Polotsk [Gediminids][Lithuanian].jpeg
 Anton Chekhov [Chekhov][Chekhovian] ## qrop l1 t3 b20 {{Osip Braz, 1898 $$}}.jpg
+Dr Charles Ian Carr Bosanquet, Rector, King's College [rector@edu] ## qrop t5 b14.jpg
 Eccentric Beauty [eccentricity@odd][eccentric@odd] ## qrop t8 b18 {{Hazel Marshall}}.jpg
 Galileo Galilei [Galileo][Galilei] ## qrop t6 r1 b16 {{Justus Sustermans, 1636}}.jpg
+Horatio _Nelson [Horatio][Nelson] ## date 1799 {{Lemuel Francis Abbott}}.jpg
 Isaac Newton [Isaac][Newton] ## qrop qt {{Godfrey Kneller, 1702 $$}}.jpg
+John _Churchill, 1st Duke of _Marlborough [Churchill][duke][Marlborough].jpg
 Kaiser Wilhelm I [kaiser][Wilhelm] {{Emil Hünten, 1891 $$}}.jpg
 King Louis XIV of France [monarch][king@title] ## qrop l2 b23 {{Justus van Egmont, c. 1651-54 $$}}.jpg
 Lenin [caricature] ## qrop t5 b13.jpg
 Louis-Dieudonné (Louis XIV), 19th Dauphin of France [dauphin] ## qrop t6 b9 {{Claude Druet, 1643 $$}}.jpg
 Noah Webster [Webster] ## crop l1 t1 {{Samuel Morse, 1800s $$}}.jpg
 Otto Eduard Leopold von Bismarck [Otto von Bismarck][Otto][Bismarck][militarist] {{Franz von Lenbach, 1890 $$}}.jpg
+Portrait of a Freemason %% detail [Freemason][Mason@Freemason][mason@Freemason] ## crop l13 r35 ## qrop l13 t13 r42.jpg
 portrait of a scholar [scholar] ## qrop l11 r23.jpg
 Portrait of Pierre-Louis Stillemans [cleric] ## qrop t8 b6 {{Jozef Janssens de Varebeke, 1849 $$}}.JPG
+Professor Sir John Temple [professor@rank] ## qrop t21 b16.jpg
 Self-Portrait with Self-Portrait with Jewish Identity Card by Felix Nussbaum {{Gerard Boersma}}.jpg
 Sir William Thomson, Baron Kelvin [Thomson][Kelvin] {{Hubert von Herkomer, 1900s $$}}.jpg
 The Gallery of Eccentricity [Burtonesque] {{Lienzos.art}}.jpg
@@ -34657,6 +34855,7 @@ The Governess [governess] ## crop t2 b2 ## qrop t18 b2 {{Jean-Baptiste-Simeon Ch
 The Man with the golden Helmet [helmet@armor][veteran] ## qrop t4 b21 {{Circle of Rembrandt, c. 1650 $$}}.jpg
 The Smothering Mother ## date 1971 ## qrop qt {{Ann Tanksley}}.jpg
 The Smothering Mother ## date 1971 ## qrop qt {{Ann Tanksley}}.txt
+The Toast [merrymaking][merriment][merry@emo][revel][revelry] ## qrop l17 r12.jpg
 The Way It Is [correctional institution][correctional facility] ## qrop l12 r8 {{Rafael DeJesus}}.jpg
 Under Scrutiny from Auntie May [scrutiny][under scrutiny][scrutinous][disapproving appraisal] ## qrop ql {{Lyn Darton}}.jpg
 Winter time [muff@fur] ## crop t1 ## qrop t16 b7 {{Francesc Masriera, 1882 $$}}.jpg
@@ -34672,6 +34871,7 @@ The Baptism of Christ [baptism] ## date 1535-1540 ## crop l1 t1 r2 ## qrop l1 t1
 The Light of Torah [Judaica][Judaism] {{Chava Roth}}.jpg
 Sailboats in a calm sunset [sailboat] ## qrop t12 b21 {{Mark Ashkenazi}}.jpg
 Spring Planting [planting][farming][till@farm][tilling the land][tilling] ## date 1922 {{Harvey Thomas Dunn}}.jpg
+square and compasses [Masonic][masonic] {{Serge Averbukh}} ### 3rd Degree Mason.jpg
 >>> ../datae\fineart {{$$}}/still-life
 coke @ drink {{Zoa Ng Wai Kwan}}.jpg
 ficus {{Circe Denyer}}.jpg
@@ -34687,10 +34887,20 @@ Red Barn Door [red][photorealism][barn door] ## date 2008 ## qrop qt {{Gary Hume
 Rings of Salvatierra [earthenware] ## qrop t7 b14 {{Jeremy Goodding}}.jpg
 Then I got Mary Pregnant [surreal][surrealism] ## date 2008 ## crop t2 r3 ## qrop t15 r3 {{Maryrose Crook}}.jpg
 submarine [sub@submarine] ## qrop l4 r21.jpg
+The Favourite of the King [favourite@favour][favorite@favour] ## qrop l7 t23 b4 {{Eduardo Zamacois y Zabala}}.jpg
+The Goon [goon@thug][gorilla@man] ## qrop l7 r18.jpg
 torpedo ## qrop qr {{Steve Newport}}.jpg
 Τhe eyes of the soul [soul] ## date 2020 {{Katerina Georgopoulou}}.jpg
 >>> ../datae/imagery
 Africa.jpg
+>>> ../datae\imagery/AI
+blueprints [blueprint].jpg
+data ## qrop l19 t17 r44 b17 ### GettyImages-1448152453.max-2600x2600.jpg
+primrose ## qrop l22 r11 {{vecteezy}}.jpg
+primula ## qrop l25 t1 r9 {{vecteezy}}.jpg
+Primula vulgaris [Primula] ## qrop l22 r11 {{vecteezy}}.jpg
+project @ noun ## qrop l19 r25 ### 2.jpg
+project @ noun [architectural] ## qrop l13 r20 ### 1.jpg
 Amazon basin [basin@river][drainage basin][catchment area][catchment basin][watershed@basin] ## qrop l16 r10.jpg
 >>> ../datae\imagery/Benson {{Michael Benson}}
 Canyon system on _Mars [canyoned].jpg
@@ -34755,6 +34965,7 @@ phalanx @ bone [phalanges] ## qrop l32 r18 {{Lila Patel & AI}}.jpg
 portal @ mystic ## qrop qt.jpg
 sketch artist [sketcher] ## qrop l8 r17.jpg
 sonar ## qropt! ## qrop q {{Image.. Tuukritööde OÜ $cc-by-sa wiki}}.jpg
+spleen @ anatomy ## crop l5 r20 ## qrop l5 r21 b1 {{Sebastian Kaulitzki}}.jpg
 Submergible Torpedo Boat, 1892 [patent] ## qrop l15 r14 ### 1.png
 Submergible Torpedo Boat, 1892 [patent] ## qrop l16 r13 ### 2.jpg
 Swiss flag [Swiss@flag].png
@@ -34777,7 +34988,7 @@ iodine [I@iodine] ## qrop l21 t1 r13 ### istockphoto-466923169-170667a.jpg
 lanthanum [La] ### istockphoto-474201141-170667a.jpg
 lithium [Li] ### istockphoto-470802481-612x612.jpg
 mercury @ chemistry [Hg] ## qrop l10 r24 ### istockphoto-465545745-612x612.jpg
-neodymium, promethium [+][Nd][Pm@promethium].jpg
+neodymium, promethium [+][Nd][Pm@promethium] ## qrop ql ## course-.jpg
 plutonium [Pu] ## qrop l11 r23 ### istockphoto-467293071-612x612.jpg
 protactinium [Pa] ### istockphoto-465856767-612x612.jpg
 rhodium [Rh] ### istockphoto-466937411-612x612.jpg
@@ -34863,11 +35074,15 @@ Dropping a _Han Dynasty Urn (3) [urn@art][dropped] ## qrop t6 b3 ## qropt!.jpg
 >>> ../datae/photo
 alleged photo of bigfoot [alleged][bigfoot] ## date 1967 ## qrop t19 b13 {{Photo.. Roger Patterson}}.jpg
 >>> ../datae\photo/art
+anime ## qrop ql.jpg
+apparatus @ device %% Galileo steampunk desk lamp by MarCoWood ## qrop t14 b9.jpg
 >>> ../datae\photo\art/architecture
 The Temple of Poseidon, Attica [Doric order] {{Photo.. Robert McCabe}}.jpg
 University of Virginia rotunda [rotunda] ## qrop l28 r5.jpg
+Avenue Q [character@person] ## qrop l16 r28.jpg
 biscuit porcelain [biscuit@porcelain][unglazed][bisque@biscuit] ## qrop t17 b8.jpg
 box office ## qrop ql {{Photo.. Ivan Cholakov $dreamstime 36231880}}.jpg
+California in hot water [installation@art][installation art][display@view] ## qrop q {{Kevin Cooley}}.jpg
 Calliope [Calliope][Muse] ## qrop qt.jpg
 Clio, Muse of History %% 2nd century, Roman copy from a Greek original, The Hermitage Museum [Clio][Muse] ## qrop t3 b34.jpg
 cloisonne enamel necklace [cloisonné][enamel@art].jpg
@@ -34886,15 +35101,19 @@ Jeanne Au Foulard by Amedeo Modligiani [Jeanne][portrait@art] ## qrop q ### 2.jp
 Jeanne Au Foulard by Amedeo Modligiani [Jeanne][portrait@art][foulard] ## qrop l9 r13 ### 1.jpg
 Painter. Oaxaca. Mexico [painter@job] ## date 1992 ## qrop t25 b8 {{Photo.. Rupert Conant}}.jpg
 portrait @ art ## qrop qr {{Miano Academy of Art}}.jpg
+sanguine @ art ## qrop l25 r19.jpg
 floral arrangement [arrangement] ## qrop t13 b7 {{Photo.. Frances Palmer}}.jpg
 Follow the Fish [outsider art] ## qrop l15 r9 {{Matt Sesow}}.jpg
 headshell with cartridge [headshell] ## crop l15 r17 ## qrop l23 r21.jpg
+invisible ink ## qrop l21 t31 r33.jpg
 Joan of Arc Statue, French Quarter, New Orleans [equestrian statue][equestrian] ## qrop t11 b23.jpg
 landscape gardening [gravel] ## qrop ql.jpg
 >>> ../datae\photo\art/literature
 booklet ## qrop q.jpg
 brochure ## qrop l18 r15.png
+Gothic type [black letter][blackletter].jpg
 Hardcover edition of Nocturnal Animals by Austin Wright [hardcover][hardback] ## qrop q.jpg
+medieval Latin manuscript leaf [parchment].jpg
 Pushkin.jpg
 writing [write, wrote, written] ## qrop l16 t1 r9.jpg
 lot @ item ## qrop ql.jpg
@@ -34906,20 +35125,26 @@ accordionist.jpg
 clash cymbals [cymbalist][clash@sound] ## qrop qt.jpg
 conductorial.jpg
 fiddler ## qrop qt.jpg
+David Gilmour [Gilmour][guitarist].jpg
+Gene Simmons [Kiss][heavy metal][rocker] ## qrop ql.jpg
 Hammond organ.jpeg
 John Coltrane [Coltrain][saxophonist][jazzman][brooding@emo] ## crop t7 b7 ## qrop t22 b7.jpg
 oboe ## qrop qr.jpg
+Punk Music Fans Portrait [punk] ## noqrop ## qrop l5 {{Photo.. George Rose}}.jpg
 ukulele [ukelele].jpg
 vinyl disc [vinyl].jpg
 vinyl disc [vinyl][vinyl record] ## qrop ql.jpg
 portfolio @ photo ## qrop q {{Jolanda van Rooyen}}.jpg
 pre-Columbian gold pectoral [pre-Columbian] ## qrop q ### Museo del Oro, Bogotá, Colombia.jpg
+projections %% Spear to Heaven by Pipilotti Rist [project@cast] ## qrop t26 b8.jpg
 red fire glass [fire glass][decorative].jpg
 restoration ## qrop l1 t11 b17.jpg
 scarab @ Egypt ## qrop l35 b2.jpg
 sculpture [sketching][sketch@art] ## qrop l9 r31 {{Photo.. Martina Cattaneo}}.jpg
 Sotheby’s [auction] ## qrop qr.jpg
 spaghetti western ## crop q.jpg
+spectacle ## qrop l29 r5.jpg
+sympathetic ink ## qrop l33 r14.jpg
 The Meidias hydria [hydria].jpg
 tonearm [tone arm] ## qrop qr ## crop l14.jpg
 viewer @ art ## crop l2 t2 r2 b2.jpg
@@ -34950,6 +35175,7 @@ graphometer ## qrop t12 r1 b8.jpg
 inkwell ## qrop t21 b4.jpg
 mariner's astrolabe [astrolabe] ## qrop t21 b7.jpg
 Roman medical knife [medical knife][scalpel][rusty] ## date 1st-3rd century AD {{Joseph Gordon Antiques}}.jpg
+sealed envelope [sealed] ## qrop l14 r10 ### 2.jpg
 sundial cannon [sundial] ## qrop l11 r12.jpeg
 Wimshurst machine %% electrostatic generator [invention] ## qrop t14 b11.jpg
 kiva ladder [+][Puebloan] ## qrop l20 t2 r14.jpg
@@ -35000,12 +35226,13 @@ tiles ## qrop ql.jpg
 >>> ../datae\photo\artifacts/tools
 folding knife ## noqrop.jpg
 folding knife ## qrop l25 r3 ### 1.jpg
-pen knife [pockeknife] ## qrop t10 b15.jpg
+pen knife [pocketknife] ## qrop t10 b15.jpg
 pocket knife [pocketknife] ## qrop t8 b17 ### 1.jpg
 pocketknife ## noqrop ### 2.jpg
 twopence [tuppence][pence] ## qrop qr.jpg
 Venetian trade beads [trade beads][beads@trade] ## qrop q.jpg
 >>> ../datae\photo/business
+coordination @ cooperation.png
 corporate stationery mockup [mockup][mock-up] ## qrop l7 r26.jpg
 >>> ../datae\photo\business/money
 farthing ## qrop qb.jpg
@@ -35030,15 +35257,17 @@ gulden @ old ### 1.jpg
 gulden @ old ### 2.jpg
 jeton %% Louis XVI ## qrop t13 r7 b17.jpg
 louis d'or %% Louis XVI à la tête nue (with an uncovered head) [à la tête nue] ## qrop t18 r1 b8.jpg
-Louis XIV écu [écu @ coin].jpg
-Louis XV écu [écu @ coin] ### 1.jpg
-Louis XV écu [écu @ coin] ### 2.jpg
-Louis XVI écu [écu @ coin].jpg
+Louis XIV écu [écu@coin] ## qrop q.jpg
+Louis XV écu [écu@coin] ## qrop q ### 2.jpg
+Louis XV écu [écu@coin] ## qrop t16 b9 ### 1.jpg
+Louis XVI écu [écu@coin] ## qrop l16 r9.jpg
 sestertius %% 14-37 AD Bronze Sestertius [sesterce] ### Divvs Augustus under Tiberius.jpg
 sestertius %% 36-37 AD Sestertius of Tiberius, Triumphal Quadriga [sesterce].jpg
 shilling ## qrop q.jpg
 tetradrachm [drachm].jpg
 stapler ## crop l20 r13.jpg
+to do list [list] ## qrop l26 r18 ### 2.png
+to do list [list] ### 1.jpg
 >>> ../datae\photo\business/trademarks
 cellophane ## qrop ql.jpg
 Frisbee [frisbee][frantic exertion][exertion] ## qrop l15 r18 ## qropt!.jpg
@@ -35047,10 +35276,15 @@ Vaseline [vaseline].jpg
 Christmas lights.jpg
 Christmas ornaments [ornaments] ## qrop q {{Photo.. Svetozar Cenisev}}.jpg
 >>> ../datae\photo/city
-Aerial view of NYC Central Park [NYC][Central Park][central park] ## qrop ql {{Photo.. Sergey Semenov}}.jpg
 air vent ## qrop t6 b28.png
 chair @ furniture ## qrop l1 t16 b10.jpeg
 chair @ furniture %% Ursici, West Romania ## date 2013 ## qrop l9 r11 {{Photo.. Tamas Dezsö}}.jpg
+>>> ../datae\photo\city/cities
+Aerial view of NYC Central Park [NYC][Central Park][central park] ## qrop ql {{Photo.. Sergey Semenov}}.jpg
+Albany, New York [Albany@New York][New York@state] ## qrop ql ### GettyImages-1185514588.jpg
+Buffalo, New York [Buffalo@New York][New York@state] ## qrop ql ### 1.jpg
+Buffalo, New York [Buffalo@New York][New York@state] ### 2.jpg
+Malé, capital of Maldives [Malé][Maldives][the Maldives] ## qrop ql {{Photo.. Shahee Ilyas}}.jpg
 Clark County Fair [funfair][fair@funfair][carnival@funfair] ## qrop l30 r3 {{Photo.. Kobby Dagan $dreamstime}}.jpg
 Entrance of an upscale Italian restaurant [upscale@wealth].jpg
 funfair [fair@funfair][carnival@funfair] ## qrop q.jpg
@@ -35065,22 +35299,39 @@ wheelie bin ## qrop l21 r23.jpg
 Hostel Art Factory [hostel] ## qrop l13 r21.jpg
 >>> ../datae\photo\city/houses
 abandoned house [abandoned] ## qrop qb.jpg
+Abandoned mill in Manchester [debris] ## qrop l10 r8.jpg
+address @ noun ## qrop q.jpg
 archway ## qrop t4 b6.jpg
 balcony @ house ## qrop qb {{Photo.. Santiago Bañón Irujo}}.jpg
 button-tufted upholstery [button-tufted][button tuft][upholstery] ## qrop q.png
+>>> ../datae\photo\city\houses/furmiture
+armrest @ chair.jpg
+canapé @ furniture ## qrop t14 b19.jpg
+carved mahogany sideboard [mahogany@furniture] ## qrop q.jpg
+Louis XV Rococo commode [commode@antique] ## crop l12 r9 ## noqrop.jpg
+loveseat [two-seater@loveseat] ## qrop l22 r3.jpg
+plush upholstered cushions [upholstered cushions][upholstered].jpg
+settee ## qrop t37 b6.jpg
+sofa cushion [cushion@sofa].jpg
+sofa seam [seam@sofa].jpg
+sofa.jpg
+Grohman's Fine Yarn Spinning Mill [debris] ## qrop l15 r2 {{Photo.. UrbexTravel}}.jpg
+hamlet ## qrop l22 r16.jpg
 house sign [est.][established].jpg
 Inside the Taj Mahal Mosque [archway] ## qrop qt {{Photo.. Jose Eduardo Silva}}.jpg
+lakeside settlement [lakeside][settlement] ## qrop l22 r16.jpg
 orangery %% Romania, Cluj-Napoca, Gradina Botanica [orangerie] ## qrop qb.jpg
 patio.jpg
 The Jantar Mantar astronomical observatory ‘guitar neck’ %% Jaipur, India [architecture] ## qrop t10 b24 {{Photo.. O’Hara}}.jpg
+wood wash basin [basin@home][wash basin][washbasin].jpg
 IQlight lamp, designed by Holger Strøm, 1973 [lamp@home] ## noqrop.jpg
 knob lock [lock@knob] ## qrop l1 r24.jpg
 lever lock [lock@lever][lever@lock] ## qrop l6 r19.jpg
-Malé, capital of Maldives [Malé][Maldives][the Maldives] ## qrop ql {{Photo.. Shahee Ilyas}}.jpg
 merry-go-round @ carousel [carousel@merry-go-round][roundabout@carousel][carrousel][gallopers] ## qrop l16 r18 {{freepik.com}} ### 2.jpg
 merry-go-round @ carousel [carousel@merry-go-round][roundabout@carousel][carrousel][gallopers] ## qrop l20 t1 r14 {{freepik.com}} ### 1.jpg
 Moulton Barn, Grand Tetons [ranch][homestead] ## qrop l6 r27 {{Photo.. Joe Garza}}.jpg
 panoramic window [panoramic] {{Photo.. Michele Marchiani}}.jpg
+park @ city ## qrop q.jpg
 picket fence [picket@fence] ## qrop ql {{Photo.. Mike Nellums}}.jpg
 pouf @ seat {{AI}}.jpg
 >>> ../datae\photo\city/stairs
@@ -35105,6 +35356,8 @@ handbag ## qrop l17 r16.jpg
 rucksack ## qrop q.jpg
 satchel ## qrop q.jpg
 schoolbag ## qrop qr.jpg
+beauty salon [salon@beauty] ## qrop t11 b18 ### 2.jpg
+beauty salon [salon@beauty] ### 1.jpg
 blazer.jpg
 burgundy cotton-velvet tuxedo jacket [cotton velvet] ## qrop qt.jpg
 chignon ## qrop qt.jpg
@@ -35133,9 +35386,18 @@ dressed up ## qrop ql.jpg
 fanny pack.jpg
 flannel shirt [flannel].jpg
 >>> ../datae\photo\fashion/footwear
+ankle-strap pump [ankle-strap pumps@flats][pump@flat][pumps@flats] ## qrop qb.jpg
+ballet flats [flats@shoes] ## qrop t19 b6.jpg
+block heel shoes [block-heel][block heel][heels] ## qrop qb.jpg
+court shoes ## qrop l11 r18.jpg
+Mary Jane flat [Mary Jane flats][flat@shoe][flats@shoes] ## qrop qb.jpg
+Mary Jane pumps @ heels [pumps@heels] ## qrop qb.jpg
+pointed toe shoes [pointed][pointed toe] ## qrop qr ### 2.jpg
+pointed toe shoes [pointed][pointed toe] ### 1.jpg
 sneakers ## qrop q ### Nike 1.jpg
 sneakers ## qrop r1 t15 b19 ### Nike 2.jpg
 sneakers [trainers] ### Nike 3.jpg
+T-strap pump [T-strap pumps@heels][pump@heel][pumps@heels] ## qrop qb.jpg
 goth ## qrop qt.jpg
 Hang'er [hanger] ## date 1996 ## qropt! ## course- {{Photo.. Dominic Rouse}}.jpg
 >>> ../datae\photo\fashion/headwear
@@ -35153,6 +35415,7 @@ Omani silver bangle with dangling bells [bangle][dangling bells].jpg
 Omani silver ear ornaments [ighlamyyat][ghalamiya][intricate][filigree].jpg
 Omani sterling silver filigree [sterling silver].jpg
 pendant.jpg
+UV-reactive neon orange data chip necklace [neon orange][chiplike].jpg
 leggings.jpg
 logo @ market ### Christian Louboutin Large Cabata Love Tote in Grained Leather.jpg
 loosen up ## qrop qt.jpg
@@ -35163,6 +35426,8 @@ pocket @ clothing ## qrop q.jpg
 red cardigan [cardigan] ## qrop t11 b14.jpg
 ruffles @ fabric ## qrop q.jpg
 shorts ## qrop q.jpg
+spa room [spas][salon and spa] ## qrop t14 b6.png
+State Dress tunic of a State Trumpeter [EIIR].jpg
 terracotta-colored linen [terracotta@color] ## qrop l14 t43.jpg
 The Talisman of Charlemagne [talisman].jpg
 tighten one's tie [tighten].jpg
@@ -35191,6 +35456,8 @@ cilantro @ herb [coriander@herb] ## qrop qr ### 1.jpg
 cilantro @ herb [coriander@herb] ## qrop qr ### 276717485.jpg
 coriander {soup} {{Photo.. Valery Guedes}}.jpg
 crab-stuffed Cheddar Bay Biscuits with lemon butter [biscuit@bun].jpg
+dates [date@fruit] ## qrop q ### 1.jpeg
+dates [date@fruit] ## qrop t22 b12 ### 2.jpg
 >>> ../datae\photo\food/dessert
 chocolate ## qrop qt.jpg
 chocolate truffles ## qrop q.jpg
@@ -35252,6 +35519,8 @@ radish.jpg
 raw dice {streaky bacon} {{Photo.. M. Lorthios}}.jpg
 red onion [red][onion@fruit] {{Photo.. A. Caste}}.jpg
 restaurant car [dining car] ## qrop t28 b5.jpg
+seasoning [season@food] ## qrop l1 r38 {{Photo.. Vitalii Borkovsky}} ### istockphoto-1492571842-170667a.jpg
+Sweet Red Pepper Jelly [jelly@jam].jpg
 >>> ../datae\photo\food/tableware
 baby fork [forks] ## noqrop ### 2.jpg
 baby fork [forks] ## qrop l13 r12 ### 1.jpg
@@ -35282,7 +35551,7 @@ strawberry fork [forks].jpg
 toaster ## qrop t15 b2.jpg
 United Steaks of America [steak] ## qrop l16 r18 {{Photo.. Dominic Episcopo}}.jpg
 Wagyu New York Strip with loaded baked potato and cream spinach [New York strip][strip steak][club steak] ## qrop t21 b12.jpg
-Gettin’ It at the Gallop [gallop] ## qrop l13 r31.jpg
+Gettin’ It at the Gallop [gallop][gait@horse] ## qrop l13 r31.jpg
 ghost.jpg
 >>> ../datae\photo/health
 camphor.jpg
@@ -35299,6 +35568,7 @@ aerosols [aerosol] ## crop t20 ## qrop l4 t21 r3 b17.jpg
 calcium ammonium nitrate [CAN][nitrate][nitrates][fertilizer].jpg
 potassium nitrate [nitrate][nitrates][fertilizer][prilled][prills].jpg
 urea.jpg
+assembly line ## crop b10 ## qrop l2 r32 b10.jpg
 clamshells @ packaging [clamshell@packaging] ## noqrop.jpg
 coping saw ## qrop l18 r7 ### 2.jpeg
 coping saw ## qrop ql ### 1.jpg
@@ -35321,14 +35591,17 @@ vacuum tube ## qrop l8 r17 ### 2.jpg
 vacuum tubes [vacuum tube] ## qrop l15 r10.jpg
 handsaw ## noqrop.jpg
 industrial printing [printing].jpg
+lumber [timber][season@dry] ## qrop q {{Beto Machado}}.jpg
 mixture [mix][mixing][mixed] ## crop l6 r7 ## qrop l19 t5 r18 ### 1.jpg
 mixture [mix][mixing][mixed] ## qrop l18 t8 r13 ### 2.jpg
 offset printing ## noqrop.jpg
 plane @ tool ## qrop l8 r11 ## qropt!.jpg
+production line ## qrop l19 r14.jpeg
 Red painted old diesel engine [engine][painted] {{Photo.. sandroraffini}}.jpg
 satellite @ space %% Vanguard 1 launched on March 17, 1958.jpg
 shaving @ plane.jpg
 sputnik ## qrop l6 r24.png
+timber [lumber][season@dry].jpg
 >>> ../datae\photo\industry/tools
 a pair of secateurs [garden shears][pruning shears][secateurs] ## qrop q ### 4.jpg
 a pair of secateurs [garden shears][pruning shears][secateurs] ## qrop q ### 5.jpg
@@ -35342,6 +35615,7 @@ ball peen hammer ## qrop qt.jpg
 Berber sugar hammer [sugar hammer][implements][utensils@kitchen] ## qrop t14 b11 ## qropt!.jpg
 crate opener [opener] ## qrop l3 r6 ## qropt!.jpg
 hammerhead @ tool ## qrop l11 r14.jpg
+hatchet head [hatchet@head].jpg
 Vintage Harley Davidson Chain Breaker [chain breaker] ### 1.jpg
 workshop @ industry %% Machinists in training, 1918 ## qrop qr {{Mike Savad}}.jpg
 knife ## qrop l6 r25 ### Emerson-Sheepdog-660x455.jpg
@@ -35352,7 +35626,6 @@ A grandmother with her grand kids shelters from the bush fire [bushfire][bush fi
 amethyst druse [+] ## qrop l8 r4 ## qropt!.jpg
 >>> ../datae\photo\nature/animals
 a shark attacking a bait [bait] {{Photo.. Dave Sandford}}.jpg
-Alligator in the Everglades [alligator] ## qrop t18 b16 {{Photo.. Sterling Lanier}}.jpg
 >>> ../datae\photo\nature\animals/aqua
 beluga sturgeon [beluga@fish] ## qrop l33 r8.jpg
 beluga sturgeon [beluga@fish][sturgeon] ## crop b1 ## qrop l5 r24 b1 {{Максим Яковлєв $cc-by-sa}}.jpg
@@ -35420,44 +35693,54 @@ yellow warbler [warbler] ## qrop l14 r20 b1 {{Photo.. Doug Lloyd}}.jpg
 brown bear [ferocious] ## qrop qt.jpg
 buffalo @ bison ## noqrop.jpg
 cicada.jpg
-cobra [forked tongue@reptile].jpg
-Divine Snake [green vine snake][snake] ## qrop l30 r7 {{Photo.. Raviprakash S S}}.jpg
+cinereous vulture %% Aegypius monachus [+][Eurasian black vulture][black vulture][monk vulture][Aegypius monachus][Aegypius] ## crop qt.jpg
 Elephant's Foot Hovering over a Chick ## qrop ql.jpg
 Elephant's Foot Hovering over a Chick ## qrop ql.txt
-fire salamander %% Salamandra salamandra [salamander][Salamandra salamandra][Salamandra] ## noqrop.jpg
-fire salamander [salamander] ## qrop l5 r29 b1.jpeg
-Glowing eyes of an alligator at dusk [red eyes][eyeshine][tapetum lucidum] ## qrop l20 r12 {{Photo.. Larry Lynch}}.jpg
 grainy planthopper %% Kallitaxila granulata [planthopper][Kallitaxila granulata][Kallitaxila].jpg
-green tree python %% Morelia viridis [python][Morelia viridis][Morelia] ## qrop q {{Photo.. Jenny Rollo}}.jpg
 >>> ../datae\photo\nature\animals/insects
 moth ## qrop q ### 1.jpg
 moth ## qrop qr ### 2.jpg
 winged scarab [scarab@Egypt] ## qrop l12 r11 ### 1.jpg
-Kaiser's spotted newt [newt] ## qrop l19 r25.jpg
 killer whale [grampus][Orcinus orca][orca][killer@whale] ## qrop l30 r8 b1 {{Photo.. Olivier Morin}}.jpg
 >>> ../datae\photo\nature\animals/mammals
 binturong [bearcat][Arctictis binturong][Arctictis] {{Photo.. ensell}}.jpg
+black panther [panther] ## qrop l19 r25.jpg
 buffalo in snow [buffalo@bison] ## noqrop {{Photo.. Tom Murphy}}.jpg
 deer fur [fur@animal].jpg
 dromedary camels %% Camelus dromedarius [dromedary][one-humped][Camelus dromedarius][Camelus] ## crop l5 r11 ## noqrop.jpg
+emperor tamarin [tamarin] ## qrop t26 b18.jpg
 European badger [Eurasian badger][badger@animal] ## qrop l5 r24 ### 3.jpg
 European badger [Eurasian badger][badger@animal] ## qrop l8 r21 ### 2.jpg
 European badger [Eurasian badger][badger@animal] ## qrop qr ### 1.jpg
 Monarch Butterfly cluster at the Pismo Beach butterfly grove [monarch butterflies] {{Photo.. Sylvia Latham}}.jpg
 Mother, calf, and escort sleeping peacefully [humpback@whale][humpback whale] ## qrop t11 b9 {{Photo.. acid-hologram}}.jpg
 oryx escape [oryx][gemsbok][gemsbuck] ## qrop ql {{Photo.. Pere Soler Isern}}.jpg
-parrot snake [Leptophis ahaetulla] {{Photo.. Theo Allofs}}.jpg
 >>> ../datae\photo\nature\animals/pets
+boxer @ dog ## qrop t22 b3.jpg
 Great Dane ## qrop l12 r10.jpg
 Maine Coon ## qrop l6 t1 r28 ### 1.png
 Maine Coon [American longhair] ## qrop t13 b20 {{Photo.. Nikki IJsendoorn}}.jpg
 Maine Coon [American longhair] {{Photo.. Sonyah Kross}}.jpg
 plesiosaur gastroliths [gastrolith][gizzard stone].jpeg
-red-eyed tree frog egg clutch %% about 5 days old [a clutch of eggs@frog][clutch@frog eggs][eggs@frog] ## qrop qb {{Photo.. Christian Ziegler}}.jpg
 repellent ## qrop t6 r22.jpg
+>>> ../datae\photo\nature\animals/reptiles
+Alligator in the Everglades [alligator] ## qrop t18 b16 {{Photo.. Sterling Lanier}}.jpg
+Bengal monitor [monitor lizard][monitor@lizard] ## qrop l10 r34.jpg
+cobra [forked tongue@reptile].jpg
+Divine Snake [green vine snake][snake] ## qrop l30 r7 {{Photo.. Raviprakash S S}}.jpg
+fire salamander %% Salamandra salamandra [salamander][Salamandra salamandra][Salamandra] ## noqrop.jpg
+fire salamander [salamander] ## qrop l5 r29 b1.jpeg
+Glowing eyes of an alligator at dusk [red eyes][eyeshine][tapetum lucidum] ## qrop l20 r12 {{Photo.. Larry Lynch}}.jpg
+green tree python %% Morelia viridis [python][Morelia viridis][Morelia] ## qrop q {{Photo.. Jenny Rollo}}.jpg
+Kaiser's spotted newt [newt] ## qrop l19 r25.jpg
+Komodo dragon [dragon lizard][monitor lizard][monitor@lizard] ## noqrop {{Photo.. Marcos del Mazo}} ### 1.jpg
+Komodo dragon [dragon lizard][monitor lizard][monitor@lizard] ## qrop q {{Photo.. Marcos del Mazo}} ### 2.jpg
+parrot snake [Leptophis ahaetulla] {{Photo.. Theo Allofs}}.jpg
+red-eyed tree frog egg clutch %% about 5 days old ## qrop qb {{Photo.. Christian Ziegler}}.jpg
+red-eyed tree frog egg clutch %% about 5 days old ## qrop qb {{Photo.. Christian Ziegler}}.txt
+spectacled cobra [spectacled].jpg
 robber fly.jpg
 snail ## qrop qr {{Photo.. E Zhang}}.jpg
-spectacled cobra [spectacled].jpg
 teeth @ animal [tooth, teeth].jpg
 tooth @ animal ## qrop l20 r13.jpg
 unhatched tadpoles [unhatched] ## qrop qt {{Photo.. Christian Ziegler}}.jpg
@@ -35465,7 +35748,6 @@ Aspen Grove, Oregon [aspen grove][aspen][grove] ## qrop l11 r14 {{Photo.. Paul N
 Bora Bora from space [lagoon][Bora Bora][Leeward Islands] ## noqrop {{Photo.. Pleiades-HR Satellite}}.jpg
 Bora Bora [lagoon] ## qrop l2 r31.jpg
 chambered nautilus shell [spiral].jpg
-cinereous vulture %% Aegypius monachus [+][Eurasian black vulture][black vulture][monk vulture][Aegypius monachus][Aegypius] ## crop qt.jpg
 evening ## qrop t21 b12 {{Photo.. Joe Geraci}}.jpg
 Eye of a hurricane [eyewall] ## date 1999 ## qrop qr {{Photo.. Chris Sattlberger}}.jpeg
 >>> ../datae\photo\nature/flowers
@@ -35532,6 +35814,9 @@ trilobite ## qrop qr.jpg
 turf @ grass.jpg
 Ubari oasis lake, Libya [oasis] ## qrop l21 r12.jpg
 vivid sunset [vivid][evening] {{Photo.. Ginny Gaura}}.jpg
+>>> ../datae\photo\nature/water
+pond ## qrop qb.jpg
+thermal mineral pool [pool@water][basin@water] ## crop l4 ## qrop l4 r29.jpg
 waterspout.jpg
 Waves at Night [seashore][sea shore] {{Photo.. Joson}}.jpg
 wind @ air ## qrop l6 r38.jpg
@@ -35545,6 +35830,7 @@ biting down on one's lower lip [bite one's lip] ## qrop l23 r8 ## qropt! {{Photo
 palm @ hand.jpg
 reversed V sign [V sign @ insult][insult@gesture] ## qrop qt.jpg
 V sign @ peace sign [V-sign][peace sign].jpg
+bouncer @ doorman ## qrop t16 b20.jpg
 Boy casts a woeful glance at doctors ## qrop l23 r10 ## qropt!.jpg
 Boy casts a woeful glance at doctors ## qrop l23 r10 ## qropt!.txt
 buck naked [buck-naked] ## course-.jpg
@@ -35571,9 +35857,10 @@ makeup of a geisha [geisha] ## qrop l28 r12.jpg
 Nervous Nellie ## qrop l3 r9 ## qropt!.png
 >>> ../datae\photo\people/portraits
 49ers.jpg
+address @ speech ## qrop qb.jpg
 Archie Shepp [Archie][Shepp][saxophonists][jazzy].jpg
 astonishment [astonished] ## qrop q.jpg
-Astonishment [astonished][flabbergasted@emo][stupefaction] ## qrop ql {{Photo.. Shinji Isobe}}.jpg
+astonishment [astonished][flabbergasted@emo][stupefaction] ## qrop ql {{Photo.. Shinji Isobe}}.jpg
 Author _Ian _Fleming [Ian][Fleming][Bondian][gamblerlike][theatricality] ## qrop l8 r13 {{Photo.. Howell Conant}}.jpg
 Beatlemania [starstruck][star-struck] ## qrop l8 r14.jpg
 despondency [despondence][despondent] ## qrop t10 r1 b24 {{Photo.. İbrahim Halil Ölmez}}.jpg
@@ -35607,7 +35894,19 @@ Washington, D.C., on May 9, 1970 [incredulity][incredulous][unyielding] ## qrop 
 Woman Hides in Fear of Sniper ## noqrop.png
 Woman Hides in Fear of Sniper ## noqrop.txt
 >>> ../datae\photo/politics
+Central Intelligence Agency [CIA][agency][intelligences] ## qrop l19 t1 r15.jpg
 >>> ../datae\photo\politics/crime
+>>> ../datae\photo\politics\crime/badges
+County Sealer of Weights and Measures badge [sealer].jpg
+Federal Bureau of Investigation [FBI][bureau@body][investigation] ## qrop q.jpg
+internal affairs division badge [internal affairs] ## qrop qb.jpg
+Los Angeles County Sheriff's Department badge [sheriff] ## qrop qt.jpg
+retired.jpg
+special agent badge [special agent] ## qrop t7 b3 ### FBI.jpg
+special agent badge [special agent][interpol].jpg
+Transportation Security Administration officer badge [TSA] ## qrop l30 r14.jpg
+basket-weave leather outside-the-waistband pancake belt holster ## qrop t17 b8.jpg
+basket-weave leather outside-the-waistband pancake belt holster ## qrop t17 b8.txt
 blackjack @ baton [cosh@baton][sap@baton][baton@police] ## qrop ql.jpg
 fingerprint [dactiloscopy] ## qrop q.jpg
 polygraph [lie detector] ## qrop l4 r11 {{Allan Swart}}.jpg
@@ -35653,6 +35952,7 @@ keyboard @ comp ## noqrop ### 4.jpg
 keyboard @ comp ### 3.jpg
 shift key ## qrop l25 r8 {{Photo.. Aslan Alphan}} ### iStock-517365541.jpeg
 tilde ## qrop l15 t11 r19.jpg
+LED crystal USB flash drive [flash drive][flash memory].jpg
 minicomputer %% DEC PDP-11~40 [PDP][DEC] ## crop t1 ## qrop q.jpg
 network settings [TCP~IP][IP][subnet mask][gateway@comp] {{Photo..  Rob Bouwman $dreamstime 65699}}.jpg
 system is busy [bluescreen] ## qrop l10 r15.jpg
@@ -35722,23 +36022,35 @@ Tesla coil [discharge@electro] ## qrop l25 r18.png
 Shirts in Guimaraes, Portugal [street art] ## qrop q.jpg
 sledge @ sled ## qrop q {{Photo.. Alessandra Meniconzi}} Frozen Land.jpg
 >>> ../datae\photo/sport
+Ali vs. Frazier [pull back@boxing][pull-back@boxing] ## qrop l11 r26.jpg
 alpenstock ## noqrop ### 1.jpg
 alpenstock ## qrop l10 r10 ## qropt! ### 2.jpg
 artificial turf [fake grass][fake lawn].jpg
+barbell back squat [back squat][squat].jpg
+battle ropes [battling ropes][ropes] ### 1.jpg
+battle ropes [battling ropes][ropes] ### 2.jpg
+battling for a rebound [rebound] ### 2.jpg
+battling for a rebound [rebound][battling] ### 1.jpg
 canoe polo [kayak polo] ## qrop q.jpeg
 diving tower [diving platform] ## qrop l9 r13 {{Photo.. Joel Meyerowitz}}.jpg
+driving layup [layup].jpg
+Dwyane _Wade soaring for a dunk [soaring for a dunk][soare@dunk][soaring] ## crop t15 b15 ## qrop t18 b26.jpg
 Eskimo roll [kayak roll] ## crop r15 ## qrop r28 ## qropt!.jpg
 fencing ## qrop l17 r8.jpeg
 >>> ../datae\photo\sport/football
+corner kick [corner@kick] ## crop t7 b7 r22 ## qrop l21 t7 r25 b7.jpg
 dribbling @ soccer ## qrop l22 r12 ## qropt!.jpg
 football @ soccer [soccer ball][soccer] ## qrop q.jpg
 football fans [hooligan] ## qrop qr.jpg
+football pitch [soccer field] ## qrop l37 r7.jpg
+lateral cut %% Laura Freigang [lateral].jpg
 offside @ soccer ## qrop l14 r20 ## qropt!.jpg
 penalty @ soccer ## qrop l6 r11 ## qropt!.jpg
 touchdown [TD@touchdown] ## qrop l24 r20 ### 1.jpeg
 touchdown [TD@touchdown] ## qrop l3 t1 r31 ### 2.jpg
-wall @ soccer %% Referee uses the spray to  mark the mandatory 10-yard distance.jpg
+wall @ soccer %% Referee uses the spray to  mark the mandatory 10-yard distance ## qrop q.jpg
 >>> ../datae\photo\sport/games
+assembling jigsaw puzzle [assembling][assemble][assembly@tech].jpg
 bishop @ chess ## crop t19 ## qrop t21 b1 ## qropt!.jpeg
 blackjack @ cards [black jack][21] ## qrop l26 r7.jpg
 four aces [four of a kind][aces] ## crop l6 r25 ## qrop l10 r37.jpeg
@@ -35749,14 +36061,17 @@ rook @ chess ## crop t17 ## qrop t26 b1.jpeg
 royal flush ## noqrop ### 2.jpg
 royal flush ## qrop l39 t8 ### 1.jpg
 three-card monte [find the lady] ## qrop l18 r7 {{Photo.. ZioDave $cc-by-sa}}.jpg
+golf course ## noqrop.jpg
 gymnasium @ gym [gym] ## qrop l13 r18.jpg
 high jumper clears the bar [high jump][high jumper] ## crop l1 t1 r1 b1 ## qrop l12 t1 r3 b1 ## qropt!.png
 hurdling [hurdler] ## crop l1 r1 t1 b1 ## qrop l1 t3 r1 b33 {{Photo.. Michael Steele}}.jpg
 monobob [bobsleigh][bobsled] ## qrop q.jpg
-net @ sport.jpg
 New York Yankees Manager Billy Martin argues with umpire Durwood Merrill [Yankees][umpire][New York Yankees] ## qrop l19 r14.jpg
 occlusion band [tourniquet][occlusion].jpg
 parkour [freerunning][free running][free runner] ## qrop l15 r9 {{Photo.. Tomasz Gudzowaty}}.jpg
+piton ## qrop l21 r8 ## qropt!.jpg
+pitons [piton] ## crop l6 r7 ## qrop l6 r19.jpg
+prone back extension [extension].jpg
 quadriceps [quads] ## crop l12 t17 r17 b36.jpg
 >>> ../datae\photo\sport/racing
 drift @ racing ## qrop l20 r11 ## qropt!.png
@@ -35771,18 +36086,26 @@ racing driver [pilot@racing] ## qrop ql.jpg
 racing helmets [autosport][helmet@sport].jpg
 street racing ## qrop l10 r26.jpg
 velodrome ## qrop l9 r16.jpg
+reaction lights [reaction].jpg
 relay baton [relay@sport][baton@sport] ## qrop l19 r14 ### 2.jpg
 relay baton [relay@sport][baton@sport] ## qrop l9 r24 ### 1.jpg
 skateboard ## crop l4 r8 ## qrop l23 r10.jpg
+skipping jumping rope [skipping][jumping ropes].jpg
 >>> ../datae\photo\sport/tennis
 baseliner [baseline@tennis] ## qrop qb ### 2.png
 baseliner [baseline@tennis] ## qrop ql ### 1.jpg
+clay court ## noqrop ### 1.jpg
 claycourt [clay court] ## qrop ql.jpg
 smash @ tennis ## qrop qt.jpg
+tennis ball in mid-air [ace@tennis] ## qrop qr.jpg
 tennis court ## noqrop.jpg
+tennis net [net@sport] ## qrop ql.jpg
+training.jpg
 tramlines and alley [tramline@tennis][alley@tennis] ## qrop l7 t1 r31.jpg
 underwater lap counter [lap@pool] ## qrop l18 r7.jpeg
-University of _Nebraska stadium [tilt-shift][stadium] ## qrop l5 r15.jpg
+University of _Nebraska stadium [tilt-shift] ## qrop l5 r15.jpg
+water polo ## qrop l30 r7 b2.jpg
+water polo player [water poloist] ## qrop l20 r24.jpg
 Windsurfer _Robby _Naish [windsurfer][windsurfing] ## qrop l3 r31 {{Photo.. Hoch Zwei}}.jpg
 >>> ../datae\photo\sport/wrestling
 aikido ## crop t5 b11 ## qrop t9 b19.jpg
@@ -35912,6 +36235,8 @@ take off @ airborn ## qrop l3 r30.jpg
 camouflage ## qrop t4 b34.jpg
 chevron @ army %% U.S. Army Sergeant.jpg
 DragonFire, 2024 [laser weapon][laser gun][laser beam] ## qrop l5 r31 b1.jpeg
+FARC insurgents [guerrilla][insurgents][insurgent][FARC] ## date 1998 ## qrop qr.jpg
+Fidel and Raúl Castro, Camilo Cienfuegos [guerrilla warfare] ## date 1957 ## qrop t15 b12.jpg
 Fort Alexander I,  Gulf of Finland, near St. Petersburg [fort].jpg
 kepi ## qrop l10 r15.jpg
 mine clearance [demining][metal detector] ## date 1967 ## qrop l8 r12 {{Photo.. Shunsuke Akatsuka}}.jpg
@@ -36568,7 +36893,7 @@ MiG-17 [MiG][fighter aircraft][fighter plane][fighter@plane][Fresco].jpg
 >>> ../datae\photo b/Bradshaw {{Photo.. Ian Bradshaw}}
 The Twickenham Streaker.jpg
 The Twickenham Streaker.txt
-trot @ horse ## qrop l8 r14.jpg
+trot @ horse [gait@horse] ## qrop l8 r14.jpg
 >>> ../datae\photo b/Brandenburg {{Photo.. Jim Brandenburg}}
 Brother Wolf [wolf] ## date 1986 ## qrop l19 r14.jpg
 Deer in Grass [hidden][hiding] ## date 1975 ## qrop l9 r24.jpg
@@ -36693,7 +37018,7 @@ crushing herbs in mortar [mortar@vessel] ## qrop t13 b21.jpg
 >>> ../datae\photo c/Chancel {{Photo.. Philippe Chancel}}
 DPRK [North Korean][Democratic People's Republic of Korea] ## date 2005.jpg
 >>> ../datae\photo c/Ciol {{Photo.. Elio Ciol}}
-corncobs drying in bundles [corncobs][drying][bundles].jpg
+corncobs drying in bundles [corncobs][drying][bundles][curing].jpg
 Detail of Coat of Arms from an Italian Renaissance Bookbinding with Velvet and Inlaid Silverwork [coat of arms] ## qrop t14 b4.jpg
 Detail of {John the Evangelist} from a Renaissance European Gold and Silverwork {Reliquary} with the Four {Evangelists} ## qrop qt.jpg
 Kingdom of _Italy Coat of Arms [Kingdom of Italy][coat of arms] ## qrop t12 b2.jpg
@@ -36762,7 +37087,7 @@ Hand of _Gerald _Warburg [cellist] ## date 1929.jpg
 Hands of Henry Cowell [pianistic] ## date 1926.jpg
 Hands of Leo Keoshian [hand@human] ## date 1973 ## qrop t7 r1 b14.jpg
 Insouciant [insouciant] ## date 1932 ## noqrop.jpg
-Lovers, _Trinity Churchyard, New York City [lovers] ## date 1956.jpg
+Lovers, _Trinity Churchyard, New York City [lovers][date@romance] ## date 1956 ## qrop qb.jpg
 Lyle Tuttle, {tattoo artist} ## date 1976.jpg
 Nun at Sacred Heart, Oakwood [nun] ## date 1976 ## qrop t12 b8.jpg
 Phoenix recumbent [recumbent] ## date 1968 ## course-.jpg
@@ -36940,7 +37265,7 @@ Gâteau Basque [Basque Country] ## qrop q ## course-.jpg
 matelote with Riesling [matelote] ## qrop qb.jpg
 mesclun with duck [mesclun] ### Aiguillettes.jpg
 piece of cake ### Barranx cake.jpg
-riwele beef broth [riwele][beef broth][broth] ## qrop qb.jpg
+riwele beef broth [riwele][beef broth][broth@soup] ## qrop qb.jpg
 saveloy salad [saveloy].jpg
 scallop and parmesan souffle [souffle] ## qrop t2 b5.jpg
 speculoos and crushed apple mille-feuille [speculoos].jpg
@@ -37228,7 +37553,7 @@ An _IBM programmer, 1965 ## qrop l25 r8.jpg
 An _IBM programmer, 1965 ## qrop l25 r8.txt
 An _IBM {programmer}, 1965 [reset button].jpg.uid-zps
 casino {gambling} %% _New _Jersey, 1981.jpg
-Fire hydrant, _Harlem, 1963 [fire hydrant][pure joy] ## crop r1 ## qropt! ## qrop t25 r1 b10.jpg
+Fire hydrant, _Harlem, 1963 [fire hydrant][pure joy][Johnny pump] ## crop r1 ## qropt! ## qrop t25 r1 b10.jpg
 Fish Monger levitates %% Trapani, Sicily, 1975 ## crop l2 r2 t2 b2 ## qrop l16 t2 r11 b2 ## qropt!.jpg
 Fish Monger levitates %% Trapani, Sicily, 1975 ## crop l2 r2 t2 b2 ## qrop l16 t2 r11 b2 ## qropt!.txt
 Hassidic _Jews celebrating %% _Jerusalem, 1972 [Hasidic][Hassidic].jpg
@@ -37811,6 +38136,8 @@ Temptations [temptation][temptations] ## date 2001 ## qrop t15 b12.jpg
 Trombone [trombone] ## date 2002 ## qrop qb.jpg
 >>> ../datae\photo ijkl/Langot {{Photo.. Michel Langot}}
 split {pea soup} with black sesame seeds and bacon.jpg
+>>> ../datae\photo ijkl/Larsson {{Carl Larsson}}
+Interior of the Fürstenberg Gallery [salon@exhibition] ## date 1885 ## qrop q.jpg
 >>> ../datae\photo ijkl/Lawton phocuisine {{Photo.. Becky Lawton}}
 apple in cider and {apple brandy}.jpg
 artichoke.jpg
@@ -37962,7 +38289,7 @@ capital @ money ## crop l1 t1 r1 b1 ## qrop l3 t1 r2 b1.jpeg
 Copa Vino (Glass of Wine) [vino].jpg
 envelope ## qrop q.jpg
 grating @ drain ## qrop q.jpg
-ladder into mirror [ladder][reflection] ## qrop t6 b18 ## qropt!.jpg
+ladder into mirror [ladder][reflection][reflex@mirror] ## qrop t6 b18 ## qropt!.jpg
 paint roller [roller] ## crop l1 t1 ## qrop l18 t1 r8.jpg
 razor blade ## qrop q.jpg
 suitcase ## qrop qt.jpg
@@ -37978,7 +38305,7 @@ Untitled [morbid curiosity][visceral concern].png
 Cargo Ship on Gaillard Cut, _Panama Canal [the Panama Canal][canal@waterway] ## qrop t19 b6.jpg
 >>> ../datae\photo mn/Mallet {{Photo.. Jean Francois Mallet}}
 a jar of {marinated} mackerels and a jar of marinated sardines.jpg
-carving a duck in a restaurant [carving][carve@food] ## qrop t21 r6 b8.jpg
+carving a duck in a restaurant [carving@food][carve@food] ## qrop t21 r6 b8.jpg
 pan-frying button mushrooms with balsamic vinegar [pan-frying].jpg
 >>> ../datae\photo mn/Maltete {{Photo.. Rene Maltete}}
 Beware of the vicious dog! [vicious] ## noqrop.jpg
@@ -38076,6 +38403,10 @@ Soviet General Secretary Leonid Brezhnev eyes actress Jill St. John ## crop b1 #
 Soviet General Secretary Leonid Brezhnev eyes actress Jill St. John ## crop b1 ## qrop l20 r12 b1 ## qropt!.txt
 Supreme Court _Justice _Thurgood _Marshall ## qrop l24 t1 r9.jpeg
 Supreme Court _Justice _Thurgood _Marshall ## qrop l24 t1 r9.txt
+>>> ../datae\photo mn/Meisel {{Steven Meisel}}
+In the Mood [in the mood] ## qrop t4 b18.jpg
+Louis Vuitton 2014 ad campaign [bucket bag] ## qrop qb.jpg
+The Art of Style [disengagement][estrangement] ## qrop qr.jpg
 >>> ../datae\photo mn/Meiselas {{Photo.. Susan Meiselas}}
 Soldiers search bus passengers %% Northern Highway, Salvador, 1980 [1980s].jpg
 The Wives %% Essex Junction, Vermont, 1974 [candid@photo][wives] ## noqrop.jpg
@@ -38145,7 +38476,7 @@ Birds of America by Audubon %% double elephant folio [book][folio] ## date 1994 
 Book and Mirror on Round Table [London] ## date 2000 ## qrop l13 r7.jpg
 book {damaged} by water ## date 2001.jpg
 camera obscura ## date 1991 ## qrop l15 r5.jpeg
-Construction with lasers and mirrors [installation][installation art] ## date 2005 ## qrop l1 r20.jpg
+Construction with lasers and mirrors [installation@art][installation art] ## date 2005 ## qrop l1 r20.jpg
 Curiouser and Curiouser [curiouser] ## date 1998.jpg
 Dodo Bird [dodo][dodo bird] ## date 1998.jpg
 Drink Me [Alice in Wonderland] ## date 1998.jpg
@@ -38576,7 +38907,7 @@ chromosphere gets visible %% total solar eclipse [chromosphere][total eclipse].j
 diamond ring before totality %% total solar eclipse [diamond ring@astro][totality][total eclipse] ## qrop q.jpg
 full solar corona %% total solar eclipse [eclipse][solar eclipse] ## qrop q.jpg
 inner corona at totality [total solar eclipse][total eclipse][totality] ## qrop l14 r19.jpg
-totality ends, beginning of diamond ring %% total solar eclipse [diamond ring@astro][totality].jpg
+totality ends, beginning of diamond ring %% total solar eclipse [diamond ring@astro][totality] ## qrop l13 r20.jpg
 Etna, {Strombolian} eruption from new fissure [Etna].jpg
 Kamokuna ocean entry at dawn [lava ocean entry][lava flow] ## qrop q.jpg
 lava finger in detail [lava] ## qrop l28 r5.jpg
@@ -38666,7 +38997,7 @@ Kamayura Shamans [Kamayura][shamans][indigenous][indigenous peoples] ## qrop l24
 Mentawai man, Indonesia [Mentawai][indigenous][indigenous peoples] ## date 2008 ## qrop l7 r20.jpg
 >>> ../datae\photo s/Sander {{Photo.. August Sander}}
 aviator ## date 1920 ## qrop qt.jpg
-bricklayer ## date 1928 ## crop t1 ## qrop t1 b30.jpg
+bricklayer [mason@bricklayer] ## date 1928 ## crop t1 ## qrop t1 b30.jpg
 court usher [usher@court] ## date 1932 ## qrop t14 b20.jpg
 Painter Heinrich Hoerle [long face@literally] ## date 1928 ## qrop t12 b8.jpg
 Young Farmers, 1914 [rurban][rurbanization] ## qrop t20 b11.jpg
@@ -38866,7 +39197,7 @@ Linda Husjord [tattoo] ## date 2000 ## qrop l4 t21 ### Gold Coast Hotel & Casino
 Mask of Tutankhamun %% The British Museum, 1972 [priceless][invaluable] ## qrop l26 t2 r8.jpg
 sale of umbrellas ## qrop l18 t22 r30 b2.jpg
 sale of umbrellas ## qrop l18 t22 r30 b2.txt
-Short Back And Sidespin %% Punk Martin Gale is so potty about Snooker he’s let it go to his head. [punk] ## noqrop.jpg
+Short Back And Sidespin %% Punk Martin Gale is so potty about Snooker he’s let it go to his head. [punk] ## noqrop ## crop l1 r1 t1 b1.jpg
 The Dealmaker Rupert Murdoch [dealmaker].jpg
 The Iron-ing Lady %% Margaret and Denis Thatcher, Kent, 1975 [Iron Lady].jpg
 toffee-nosed rose judges %% RHS Chelsea flower show, London, 1967 ## qrop l31 t4 r5 b1.jpg
@@ -39055,7 +39386,8 @@ tuna and piperade sandwich [piperade].jpg
 vieux-garçon jam savarin [savarin] ## qrop qb ### [rum baba][baba au rhum][baba].jpg
 white chocolate mousse with summer fruit and lime [dessert] ## qrop t11 b14.jpg
 >>> ../datae\photo t-z/Van Sickle {{Photo.. Ken Van Sickle}}
-girl friends [peer scrutiny][risqué][social policing][reproach][reproachful][disapproving evaluation] ## qrop l18 t1 r17.jpg
+girl friends ## qrop l18 t1 r17.jpg
+girl friends ## qrop l18 t1 r17.txt
 Grand Central Station [platform@railway] ## qrop q.jpg
 Howl, 1959 [bohemian] ## qrop l11 t1 r18.jpg
 job hunting ## date 1957 ## noqrop.jpg
@@ -39156,7 +39488,7 @@ The Circle, LaSalle Street at Amsterdam Avenue, Harlem, New York, 1946 [Harlem].
 >>> ../datae\photo t-z/Weegee {{Photo.. Weegee (Arthur Fellig)}}
 Lovers with 3-D Glasses at the Palace Theater [lovers][intimate@sexual] ## date 1943.jpg
 Simply add boilling water. [simply] ## date 1937 ## qrop qb.jpg
-Summer, the Lower East Side [cooling off][cool off@temperature] ## date 1937 ## qrop l4 t1 r18.jpg
+Summer, the Lower East Side [cooling off][cool off@temperature][Johnny pump] ## date 1937 ## qrop l4 t1 r18.jpg
 Viewing Picasso Painting at the Tate [viewer@art] ## date 1960 ## qrop ql.jpg
 >>> ../datae\photo t-z/Wegman {{Photo.. William Wegman}}
 Blizzard, 2003 [blizzardlike][blizzardous].jpg
@@ -39176,7 +39508,7 @@ Daddy Grace, 1955 [cash@money] ## qrop l27 r1.jpg
 >>> ../datae\photo t-z/Weston {{Photo.. Brett Weston}}
 Driftwood, Port Orford [driftwood] ## date 1974 ## qrop qr.jpg
 Glacial Silt, Alaska [glacial flour][rock flour][stonemeal] ## date 1973 ## crop l1 ## qrop l1 r14.jpg
-Hot House Plants, Botanical Garden, San Francisco [hothouse flower@literally] ## date 1978.jpg
+Hot House Plants, Botanical Garden, San Francisco [hothouse flower@literally] ## date 1978 ## qrop l8 t1.jpg
 mud cracks [mudcrack][crack@mud] ## date 1977 ## noqrop ### 1.jpg
 mud cracks [mudcrack][crack@mud] ## date 1977 ## qrop q ### 2.png
 Stream Running into the _Pacific _Ocean [estuary] ## date 1968 ## qrop ql.jpg
@@ -39267,6 +39599,7 @@ acedia ## qrop qt.jpg
 acedia ## qrop qt.txt
 acedia %% Detail from a fresco in the Hall of Vices and Virtues, Castiglioni Mantegazza castle, 15th century [].jpg.uid-zps
 Ada @ book ## qrop t2 b2 ## qropt!.jpg
+Aroostook County, Maine, 1942 [pump@device] ## qrop t13 b9 {{Photo.. John Collier Jr.}}.jpg
 Australian 11th Battalion, Great Pyramid of Giza, 1915 [battalion] ## qrop ql {{$$wiki}}.jpg
 Bee Jackson, 1920s [Charleston@dance] ## qrop t7 b6 ## qropt!.jpg
 Books with a portrait of Émile Zola with his father [Zola][Zolian] ## noqrop {{Photo.. Émile Zola, 1901 $$}}.jpg
@@ -39325,6 +39658,7 @@ nuclear blast [nuclear bomb][A-bomb] {{$$}}.jpg
 Order of the Golden Fleece [insignia@symbol] {{$$wiki}}.jpg
 >>> ../datae\photo {{$$}}/persons
 Dmitri Mendeleev [Mendeleev] ## date 1897 ## qrop t17 r2 b13.jpg
+Ferdinand Schmutzer self portrait [drafting table][drawing board] ## date circa 1910 ## qrop qb.jpg
 James Joyce [Joyce] ## crop t2 l1 r1 {{Photo.. Camille Ruf, ca. 1918}}.jpg
 Karl Marx [Marx][Marxism] ## qrop t11 b19 {{Photo.. John Mayall, ca. 1875 $$}}.jpg
 Marie Curie [Curie].jpg
@@ -39340,6 +39674,7 @@ Sigmund Freud [Sigmund][Freud][morosity][morose][saturnine] ## qrop l1 t8 b26 {{
 Vladimir Nabokov [Nabokovian] {{Photo.. Karl Bulla, 1907 $$}}.jpg
 Yanina Zhejmo on the set of Cinderella, 1947 [Cinderella] ## qrop l7 r23.jpg
 _Alice _Pleasance _Liddell [+] {{Photo.. Lewis Carroll, 1858 $$}}.jpg
+_Marilyn _Monroe %% 1953 publicity still [blond][blonde] ## qrop l1 t6 b11 {{$$}}.jpg
 recruitment poster, 1917 [recruitment] ## qrop t14 b12 ## qropt!.jpg
 rifled barrel [+] ## qrop l5 r3 {{$$Rickochet wiki}}.jpg
 >>> ../datae\photo {{$$}}/science
@@ -39615,13 +39950,13 @@ crocodile clips [crocodile clip][alligator clip] ## qrop t12 b8 {{Photo.. Timoth
 crown @ royal {{Photo.. Konstantin Shaklein $dreamstime}}.jpg
 crown of a tree [crown@tree] ## qrop l25 r20 b17 {{Photo.. Tilltibet $dreamstime 9914229}} ### Robinia.jpg
 dock @ pier ## qrop ql {{Photo.. Uschi Hering $dreamstime 16349}}.jpg
-fairway bunker [hazard@golf][golf course] ## qrop qr {{Photo.. Shawn Low $dreamstime 4865012}}.jpg
+fairway bunker [hazard@golf][golf courses] ## qrop qr {{Photo.. Shawn Low $dreamstime 4865012}}.jpg
 fan @ hand-held ## qrop l19 r15 {{Photo.. Photofit $dreamstime 11115553}}.jpg
 fan @ hand-held ## qrop ql {{Photo.. Marietjie Opperman $dreamstime 82497107}}.jpg
 fans [fan@person] ## qrop l15 r19 {{Photo.. Krutenyuk $dreamstime 38066446}}.jpg
 gallery @ mine ## qrop l12 r22 {{Photo.. Aniuszka $dreamstime 16348700}}.jpg
 gallery @ mine ## qrop l13 r20 {{Photo.. Teprzem $dreamstime 13135274}}.jpg
-golf course ## qrop ql {{Photo.. Marchello74 $dreamstime 46289380}}.jpg
+golf course ## qrop l4 r29 {{Photo.. Marchello74 $dreamstime 46289380}}.jpg
 haircut [clip@cut] ## qrop t22 b10 {{Photo.. Joyfull $dreamstime 7894992}} ### salon haircut.jpg
 hat-trick @ magician ## qrop t25 b3 ## qropt! {{Photo.. Mirela Schenk $dreamstime 2336588}} ### Rabbit coming out from magic hat.jpg
 hurdle ## qrop l27 r7 {{Photo.. Wcjhodream $dreamstime 28816202}}.jpg
@@ -40096,7 +40431,6 @@ St. Louis Arch [St. Louis][Saint Louis][arch@art] ## noqrop {{Photo.. juliapom $
 The national academy, Athens [portico] ## crop l15 ## qrop l22 t21 r15 {{Photo.. Dpikros $dreamstime 23944262}}.jpg
 Weisman Art Museum, University of Minnesota [postpostmodern][postmodernism][deconstructivism] ## qrop l23 r10 {{Photo.. Sophiejames $dreamstime 30601061}}.jpg
 art deco [Art Deco] ## crop t3 ## qrop t7 b17 {{Everett Collection Inc. $dreamstime 52013178}} ### Young woman standing like a statue.jpg
-avant-garde {{Photo.. Minervastudio $dreamstime 5246286}} Abstract.jpg
 carnival @ festival ## qrop q {{Photo.. Granderiviere $dreamstime 79415572}}.jpg
 >>> ../datae\photo_dreamstime\art/circus
 acrobat ## 16+ ## qrop t18 b15 {{Photo.. Davesfreelancephotos $dreamstime 20671151}} ### Natalia McCauley.jpg
@@ -40315,7 +40649,7 @@ cheque @ bank [check@bank] ## qrop l3 r30 {{Photo.. Matthew Benoit $dreamstime 6
 >>> ../datae\photo_dreamstime\business/coins
 20 francs [franc] ## qrop ql {{Photo.. Netfalls $dreamstime 28313771}}.jpg
 20 kopecks [kopeck][kopecks] ## qrop ql ## course- {{Photo.. Anton Ishchenko $dreamstime 60821774}}.jpg
-200 escudos [escudo@new] {{Photo.. Odecam650 $dreamstime 59082285}}.jpg
+200 escudos [escudo@new] ## qrop q {{Photo.. Odecam650 $dreamstime 59082285}}.jpg
 5 dollars gold coins [coin@money][gold coin] ## qrop l14 r20 {{Photo.. Netfalls $dreamstime 28313792}}.jpg
 5 rupees [coin@money] ## qrop qr {{Photo.. Sangeeta Dash $dreamstime 50246977}}.jpg
 50 centimes [centime] ## qrop l3 r31 {{Photo.. Rzihlman $dreamstime 13673374}}.jpg
@@ -40691,7 +41025,7 @@ clapperboard ## qrop l23 r2 {{Photo.. Irochka $dreamstime 33407236}}.jpg
 clapperboard [clapper board][clapper@cinema][cinema@art] ## qrop l6 r19 {{Photo.. Irochka $dreamstime 33407212}}.jpg
 film stock [film@medium] ## qrop l47 t13 r3 b20 {{Photo.. Juliana Galluccio $dreamstime 814485}}.jpg
 film stock [film@medium] ## qrop q {{Photo.. Andre Maritz $dreamstime 74656}} ### film reel.jpg
-Green Lantern, Superman and Batman [superhero][superheroes] ## qrop l17 r8 {{Photo.. Martingraf $dreamstime 25574316}}.jpg
+Green Lantern, Superman and Batman [superhero][superheroes][Superman][Batman] ## qrop l17 r8 {{Photo.. Martingraf $dreamstime 25574316}}.jpg
 movie theater [cinema@movie theater] ## qrop l11 r23 {{Photo.. Pavel Losevsky $dreamstime 20004384}}.jpg
 movie theater [cinema@movie theater] ## qrop l6 r28 {{Photo.. Pavel Losevsky $dreamstime 33337157}}.jpg
 Oscar @ award ## qrop qr {{Photo.. Guinevra $dreamstime 50620039}}.jpg
@@ -40974,7 +41308,7 @@ nail varnish ## qrop ql {{Photo.. Marietjie Opperman $dreamstime 76264470}}.jpg
 patchouli ## qrop ql {{Photo.. Stephen Orsillo $dreamstime 63423485}}.jpg
 pedicure ## qrop l8 r25 {{Photo.. Dmitriy Shironosov $dreamstime 12499965}}.jpg
 pedicure [pedi] ## qrop l6 r27 {{Photo.. A1ex76 $dreamstime 46902445}}.jpg
-perfume bottles @ old [perfumes][perfume bottle] {{Photo.. Deborah Dixon $dreamstime 11758451}}.jpg
+perfume bottles @ old [perfumes][perfume bottle@old] {{Photo.. Deborah Dixon $dreamstime 11758451}}.jpg
 perfume spray [spray] ## qrop ql {{Photo.. Ajen2000 $dreamstime 19950917}}.jpg
 piercing @ body ## qrop l3 r12 {{Photo.. Rus09 $dreamstime 12493706}}.jpg
 powder ## qrop l15 r19 {{Photo.. Carla Zagni $dreamstime 49080214}}.jpg
@@ -41011,7 +41345,8 @@ Lycra [lycra] ## qrop l35 t29 r31 b20 {{Photo.. Eallko $dreamstime 69468304}}.jp
 Medea statue, Batumi [Golden Fleece][Medea] ## qrop t15 r31 b39 {{Photo.. Tuncay Demir $dreamstime 53180237}}.jpg
 mohair ## qrop ql {{Photo.. Lunamarina $dreamstime 14562546}}.jpg
 mohair ## qrop qr {{Photo.. Les Palenik $dreamstime 12799391}}.jpg
-nylon ## qrop t17 b3 ## qropt! {{Photo.. Vladvitek $dreamstime 11451837}}.jpg
+nylons [nylon] ## noqrop {{Photo.. Vladvitek $dreamstime 11451819}}.jpg
+nylons [nylon] ## qrop t17 b3 ## qropt! {{Photo.. Vladvitek $dreamstime 11451837}}.jpg
 organza ## qrop l30 r4 b2 ## qropt! {{Photo.. Severija $dreamstime 30456367}}.jpg
 organza ## qrop qr {{Photo.. Ivan Sazykin $dreamstime 1939811}}.jpg
 organza ## qrop qr {{Photo.. Severija $dreamstime 24613200}}.jpg
@@ -41265,7 +41600,7 @@ vermicelli ## qrop ql {{Photo.. Yuriy Prokopyev $dreamstime 49604309}}.jpg
 artichoke soup [soup] ## qrop q {{Photo.. Logichecreative $dreamstime 37048498}}.jpg
 beet and carrot soup [soups] ## qrop t2 r35 {{Photo.. Raluca Tudor $dreamstime 49951240}}.jpg
 borsch [borscht] {{Photo.. Enika $dreamstime 22635804}}.jpg
-bouillon ## qrop ql {{Photo.. Lognetic $dreamstime 17019966}}.jpg
+bouillon [broth@bouillon] ## qrop ql {{Photo.. Lognetic $dreamstime 17019966}}.jpg
 cream of corn salad soup [cream soup] ## sic! ## qrop t12 b5 {{Photo.. Food-micro $dreamstime 23703775}}.jpg
 gazpacho ## qrop qr {{Photo.. Alexander Mychko $dreamstime 33229720}}.jpg
 goulash soup [goulash] ## qrop l10 r25 b3 {{Photo.. Ingrid Heczko $dreamstime 12866176}}.jpg
@@ -41470,7 +41805,7 @@ purple cauliflower [cauliflower][cauli] ## qrop qr {{Photo.. Minaret2010 $dreams
 red kuri squash [winter squash] ## qrop q {{Photo.. Tharvron Posri $dreamstime 46291608}}.jpg
 red peppers {{Photo.. Igor Stevanovic $dreamstime 26578558}}.jpg
 sweet pepper ## qrop l23 r11 {{Photo.. Draftmode $dreamstime 41504512}}.jpg
-tomatoes and lemon slices [slice@food] ## qrop ql {{Photo.. Alekseykolotvin28 $dreamstime 37448999}}.jpg
+tomatoes and lemon slices [slice@food][lemon wheel] ## qrop ql {{Photo.. Alekseykolotvin28 $dreamstime 37448999}}.jpg
 tomatoes [tomato] ## qrop l16 r9 {{Photo.. Monika Adamczyk $dreamstime}}.jpg
 tomatoes [tomato] ## qrop q {{Photo.. Sundaemorning $dreamstime 42297393}}.jpg
 tomatoes [tomato] ## qrop ql ## crop r10 {{Photo.. Adrea $dreamstime 22409819}}.jpg
@@ -42040,7 +42375,7 @@ a pouting child [pout][pouting][sulkiness@emo][sulky@emo] ## qrop l25 b1 r9 {{Ph
 A Step into the Darkness, 1938 ## qrop l19 r2 {{Photo.. Everett Collection Inc. $dreamstime 52017283}}.jpg
 A Step into the Darkness, 1938 ## qrop l19 r2 {{Photo.. Everett Collection Inc. $dreamstime 52017283}}.txt
 act up [petulance][petulant] ## qrop l19 r14 {{Photo.. Tatyana Vychegzhanina $dreamstime 120435851}}.jpg
-affable mockery [tease][glee@emo] ## qrop l19 r15 {{Photo.. Khosrork $dreamstime 105420672}}.jpg
+affable mockery [tease][glee@emo][jest] ## qrop l19 r15 {{Photo.. Khosrork $dreamstime 105420672}}.jpg
 alarm @ emo [alarmed@emo][hypervigilance][hypervigilant] ## qrop q {{Photo.. Razzdazzstock $dreamstime 76059354}}.jpg
 anger [angry][apoplexy@emo][apoplectic@emo] ## qrop l20 r13 {{Photo.. Fcscafeine $dreamstime 63598258}}.jpg
 angry monkey [angry] ## qrop l20 r13 {{Photo.. Andrei Dumitriu $dreamstime 57815613}}.jpg
@@ -42051,7 +42386,8 @@ arrogance [arrogant][dislike][contemptuous] ## qrop l4 t1 r30 {{Photo.. Airdone 
 bereavement [despaired][despairing][languor][languorous] ## qrop l18 r15 {{Photo.. Viachaslau Rutkouski $dreamstime 65405049}}.jpg
 bitter resentment ## qropt! ## qrop t5 b28 {{Photo.. Alena Dudaeva $dreamstime 31144637}}.jpg
 bitter resentment ## qropt! ## qrop t5 b28 {{Photo.. Alena Dudaeva $dreamstime 31144637}}.txt
-cheerfulness [cheerful][ebullience@emo][ebullient@emo] ## qrop l19 r14 {{Photo.. Maksym Azovtsev $dreamstime 107698514}}.jpg
+cheerfulness ## qrop l19 r14 {{Photo.. Maksym Azovtsev $dreamstime 107698514}}.jpg
+cheerfulness ## qrop l19 r14 {{Photo.. Maksym Azovtsev $dreamstime 107698514}}.txt
 compunction [compunctious][abasement@emo] ## qrop l22 t1 r12.jpg
 conflict @ noun ## qrop l12 r21 {{Photo.. Endostock $dreamstime 3102047}}.jpg
 contempt [defiance][insult@verb][middle finger] ## qrop l13 r20 {{Photo.. Igor Korionov $dreamstime 7664342}}.jpg
@@ -42063,11 +42399,12 @@ diffidence [diffident][shy][shyness][timidness][timid] ## qrop l14 r19 {{Photo..
 disappointment ## qrop l29 r3 {{Photo.. Roman Stetsyk $dreamstime 118489803}}.jpg
 disappointment ## qrop l29 r3 {{Photo.. Roman Stetsyk $dreamstime 118489803}}.txt
 disdain [disdainful][abhorrence][distaste][repugnance] ## qrop l7 r27 {{Photo.. arthurzeps $dreamstime 67324753}}.jpg
-disgruntlement [disgruntled][petulant][malcontent][cantankerous][splenetic] ## qrop l21 r8 b1 {{Photo.. Tatyana Vychegzhanina $dreamstime 119274368}}.jpg
+disgruntlement ## qrop l21 r8 b1 {{Photo.. Tatyana Vychegzhanina $dreamstime 119274368}}.jpg
+disgruntlement ## qrop l21 r8 b1 {{Photo.. Tatyana Vychegzhanina $dreamstime 119274368}}.txt
 displeasure [unpleased][peevish][querulous][petulant indignation] ## qrop qr {{Photo.. Andrii Biletskyi $dreamstime 107756418}}.jpg
 distaste {Photo.. Marcin Maslowski $dreamstime 104463535 $t2 b27}.jpg
 disturbing message [disturbing][discomposure][discomposed] ## qrop t3 r1 b31 {{Photo.. Yann Poirier $dreamstime 19010878}}.jpg
-droll skepticism [droll] {Photo.. Volodymyr Melnyk $dreamstime 92959511 $q}] ## qrop l16 r17.jpg
+droll skepticism [droll] ## qrop l16 r17 {{Photo.. Volodymyr Melnyk $dreamstime 92959511}}.jpg
 empathy [emphatic][yearning][yearnful] ## qropt! ## qrop l29 t1 r5 {{Photo.. Elliot Burlingham $dreamstime 30432328}}.jpg
 empty [dumbfounded][disbelief][disbelieving] ## qrop q {{Photo.. Vadymvdrobot $dreamstime 72389025}}.jpg
 exaggerated confusion [exaggeration][exaggerated][confusion@emo][confused@emo] ## qrop l16 r17 {{Photo.. Koldunova Anna $dreamstime 107906439}}.jpg
@@ -42533,7 +42870,7 @@ star @ form ## qrop q {{Photo.. Lubastock $dreamstime 59690121}}.jpg
 tarot cards [tarot][tarotology] ## qrop ql {{Photo.. Wavebreakmedia Ltd $dreamstime 60538915}}.jpg
 whirling dervish [+][Whirling Dervish] ## qropt! ## qrop l11 r22 {{Photo.. Farek $dreamstime 12332207}}.jpg
 white ghost, black lantern [ghost] ## qrop l17 r16 {{Photo.. Maljalen $dreamstime 21653278}}.jpg
-Yin and Yang Baoding Balls [yin and yang][yin-yang][Baoding balls] ## qrop l2 r32 ## qropt! {{Photo.. Sevenkingdom $dreamstime 58759009}}.jpg
+Yin and Yang Baoding Balls [yin and yang][yin][yang][yin-yang][Baoding balls] ## qrop l2 r32 ## qropt! {{Photo.. Sevenkingdom $dreamstime 58759009}}.jpg
 zodiac ## crop l1 r1 t1 ## qrop l1 t1 r2 {{Photo.. Baloncici $dreamstime 3086268}}.jpg
 zombie ## qrop t15 b19 {{Photo.. Castaldostudio $dreamstime 44919134}} ### [Zombie Experiment].jpg
 >>> ../datae\photo_dreamstime/nature
@@ -42950,7 +43287,7 @@ red canary (Serinus canaria) [canary@bird][Serinus] ## qrop q {{Photo.. Isselee 
 Abyssinian cat ## qrop l15 r18 {{Photo.. Roksana Bashyrova $dreamstime 27708601}}.jpg
 Angora cat [Angora@cat][angora@cat] ## qrop l14 r20 {{Photo.. Anatoly Frumgartz $dreamstime 56412392}}.jpg
 cat ## qrop t13 b11 ## qropt! {{Photo.. Hannadarzy $dreamstime 45962484}}.jpg
-Chinchilla cat [chinchilla@cat] {{Photo.. Bluehand $dreamstime 19718492}}.jpg
+chinchilla cat [chinchilla@cat] ## qrop qb {{Photo.. Bluehand $dreamstime 19718492}}.jpg
 Donskoy ## qrop l12 r21 b1 {{Photo.. Vital Sharepchankau $dreamstime}}.jpg
 Egyptian Mau ## qrop l8 r16 {{Photo.. Bigandt $dreamstime 41135440}}.jpg
 kitten ## qrop q {{Photo.. Anastasiia Prokofyeva $dreamstime 44532516}}.jpg
@@ -43319,8 +43656,8 @@ tiara ## qrop l18 r15 {{Photo.. E. Spek $dreamstime 7178277}} ### crown.jpg
 Borobudur Temple, Java, Indonesia [Borobudur][Buddhism] ## qrop l11 r11 ## qropt! {{Photo.. Pigprox $dreamstime 34285743}}.jpg
 Buddha ## qrop t8 b17 {{Photo.. Daisy $dreamstime 289705}} ### Reclining buddha.jpg
 Buddhist monks [Buddhist] ## qrop q {{Photo.. Paul Bielicky $dreamstime 96539157}}.jpg
+mala [Tibetan rosary][beads@prayer] ## qrop t29 b4 {{Photo.. Dmitry Rukhlenko $dreamstime 31540498}} ### Tibetan Buddhism.jpg
 meditation ## qrop q {{Photo.. Priyeraj $dreamstime 47655495}}.jpg
-prayer beads [beads@prayer] {{Photo.. Dmitry Rukhlenko $dreamstime 31540498}} ### Tibetan Buddhism.jpg
 Shanti stupa [Shanti][stupa] ## qrop l3 r31 {{Photo.. Kodym $dreamstime 8950248}}.jpg
 Statue of Buddha of Nirvana, Thailand [nirvana] ## qrop l8 r26 {{Photo.. Svetlana Day $dreamstime 53127174}}.jpg
 >>> ../datae\photo_dreamstime\religion/Christianity
@@ -43371,8 +43708,8 @@ drawing tools [drawing@tool][tools@draw] ## crop ql {{Photo.. Akorzhycz $dreamst
 glue stick ## qrop l15 r18 {{Photo.. Murali Nath $dreamstime 83002291}}.jpg
 graphite pencils of various hardness [hardness] ## qrop q {{Photo.. Anton Starikov $dreamstime 21280121}}.jpg
 gym [gymnasium@gym] ## qrop l15 r18 {{Photo.. Wirelessg $dreamstime 8752971}}.jpg
-letters @ symbols [letter@symbol] ## qrop l6 r28 b1 {{Photo.. 350jb $dreamstime 14359821}}.jpg
 letters @ symbols [letter@symbol] ## qrop qb {{Photo.. Premat $dreamstime 9998873}}.jpg
+letters @ symbols [letter@symbol][character@symbol] ## qrop l6 r36 b13 {{Photo.. 350jb $dreamstime 14359821}}.jpg
 lockers ## qrop q {{Photo.. Sharpshutter $dreamstime 31255682}}.jpg
 Mason Street Elementary School, San Diego [elementary school][classroom] ## crop l15 r15 ## qrop l18 r15 {{Photo.. William Perry $dreamstime 24855773}}.jpg
 microscope ## qrop l29 r4 {{Photo.. Bogdan Hoda $dreamstime 52014560}}.jpg
@@ -43444,7 +43781,7 @@ laboratory mouse given intraperitoneal injection [intraperitoneal injection][int
 laboratory rat [rat@lab] {{Photo.. Brunoweltmann $dreamstime 17677930}}.jpg
 magnolia petals [petals] ## qrop q {{Photo.. Minaret2010 $dreamstime 39577007}}.jpg
 microbiology ## qrop l26 ## qropt! {{Photo.. Olena Pavlovich $dreamstime 44564859}} ### biomedical.jpg
-mold colonies [mold@bio][colony@bio] ## qrop l21 r12 {{Photo.. Nikkytok $dreamstime 22362716}}.jpg
+mold colonies [mold@bio][colony@bio][colony@group] ## qrop l21 r12 {{Photo.. Nikkytok $dreamstime 22362716}}.jpg
 mosquito larvae [larva] ## qrop l15 r19 b1 {{Photo.. Gordzam $dreamstime 63346971}}.jpg
 nephron {{Science Pics $dreamstime 47649179}}.jpg
 peat pot ## qrop qr {{Photo.. Eshmadeva $dreamstime 91828925}}.jpg
@@ -43707,7 +44044,7 @@ martial arts ## qrop l17 r16 {{Photo.. Jovani Carlo Gorospe $dreamstime 13240906
 MMA fighter [+] ## qrop l28 t1 r6 {{Photo.. Chelsdo $dreamstime 69407392}}.jpg
 Muay Thai boxer [Muay Thai][Thai boxing] ## qrop l19 r14 {{Photo.. Chalermphon Kumchai $dreamstime 43986945}}.jpg
 nunchaku ## qrop t9 b25 {{Photo.. Wavebreakmedia Ltd $dreamstime 81432562}}.jpg
-professional wrestler [wrestler@prof] {{Photo.. Juliet Eden $dreamstime 30142863}}.jpg
+professional wrestler [professional wrestling][wrestler@prof] ## qrop l15 r19 {{Photo.. Juliet Eden $dreamstime 30142863}}.jpg
 red belt [belt @ martial arts] ## qrop l30 r3 ## crop l17 {{Photo.. Arinahabich08 $dreamstime 31530294}} ### Tae Kwon Do.jpg
 round @ sport ## qrop ql {{Photo.. Aleksandar Kamasi $dreamstime 80757133}}.jpg
 sensei ## qrop qr {{Photo.. Studio Dream $dreamstime 4362516}} Wudang Tai Chi master.jpg
@@ -43770,8 +44107,8 @@ cards ## qrop ql {{Photo.. Yukchong Kwan $dreamstime 15596596}}.jpg
 croupier ## qrop q {{Everett Collection Inc. $dreamstime 52004274}}.jpg
 darts @ game ## qrop l18 r16 {{Photo.. Studio Dream $dreamstime 1445642}}.jpg
 four of a kind ## qrop ql {{Photo.. Sergey Nazarov $dreamstime 104855755}}.jpg
-frame~rack [frame@billiards][rack@billiards] ## qrop l23 t1 r11 {{Photo.. Maria Dryfhout $dreamstime 15894377}}.jpg
 frame~rack [frame@billiard][rack@billiard] ## qrop l19 r14 {{Photo.. Richard Seeney $dreamstime 1713461}}.jpg
+frame~rack [frame@billiard][rack@billiard] ## qrop l23 t1 r11 {{Photo.. Maria Dryfhout $dreamstime 15894377}}.jpg
 gambling {{Photo.. Sergey Nazarov $dreamstime 104855347}}.jpg
 gambling {{Photo.. Sergey Nazarov $dreamstime 104856348}}.jpg
 game of jacks [jacks][jackstones][knucklebones] {{Photo.. Aurora Esperanza Ángeles Flores $dreamstime 56963327}}.jpg
@@ -43848,7 +44185,7 @@ deck of cards [+] ## qrop l15 r18 {{Photo.. Alan Lucas $dreamstime 96570241}}.jp
 dice @ game ## qrop l5 r29 {{Photo.. Guy Shapira $dreamstime 8941492}}.jpg
 dice @ game ## qrop ql {{Photo.. Marietjie Opperman $dreamstime 72124432}}.jpg
 domino effect ## qrop l8 r13 {{Photo.. Tijanap $dreamstime 34471627}}.jpg
-dominoes [domino@piece] ## qrop qr {{Photo.. Dejan Krsmanovic $dreamstime 55685244}}.jpg
+dominoes @ piece [domino@piece] ## qrop qr {{Photo.. Dejan Krsmanovic $dreamstime 55685244}}.jpg
 folded chessboard [folded] ## qrop l26 r10 {{Photo.. nesterov91 $dreamstime 86036328}}.jpg
 folding chessboard [folding] ## noqrop {{Photo.. nesterov91 $dreamstime 86036282}}.jpg
 go @ game ## qrop l30 r4 {{Photo.. Inyosibee $dreamstime 40535744}}.jpg
@@ -43990,7 +44327,7 @@ propeller @ aero [prop@aero][turboprop] ## qrop qr {{Photo.. Tea $dreamstime 518
 quadcopter [quadrocopter] ## qrop l18 r16 b1 {{Photo.. Tomáš Liška $dreamstime 49673869}}.jpg
 quadcopters [quadrocopters][drones][drone@aero][UAV] ## qrop l23 t1 r11 {{Photo.. Colicaranica $dreamstime 101954519}}.jpg
 radar ## qrop l32 b9 {{Photo.. 1971yes $dreamstime 6467302}}.jpg
-tarmac @ apron [airport apron][apron@airport][flight line][ramp@airport] {{Photo.. Oleg Fedorenko $dreamstime 2511945}}.jpg
+tarmac @ apron [airport apron][apron@airport][flight line][ramp@airport] ## qrop ql {{Photo.. Oleg Fedorenko $dreamstime 2511945}}.jpg
 upside down ## qrop q {{Photo.. Heathpt1 $dreamstime 98383064}}.jpg
 vertical stabilizer ## qrop l4 r30 {{Photo.. Oleg Fedorenko $dreamstime 2511945}}.jpg
 wing @ plane ## qrop l42 t23 {{Photo.. Paweł Szpytma $dreamstime 3102873}}.jpg
@@ -44440,7 +44777,7 @@ Maldives [the Maldives] ## qrop qr {{Photo.. Martin Valigursky $dreamstime 22606
 Miami Beach, Florida [hotel] ## qrop q {{Photo.. Fotomak $dreamstime 36624275}}.jpg
 New Zealand [kiwi@bird] ## qrop l13 r6 {{Photo.. Awcnz62 $dreamstime 40819684}}.jpg
 passport ## qrop l18 r15 {{Photo.. Olivier Le Queinec $dreamstime 1835787}}.jpg
-salt cave in a spa center [spa] ## qrop l24 r10 {{Photo.. Ales Borut Ivanko $dreamstime 24892014}}.jpg
+salt cave in a spa center [spas][salon and spa] ## qrop l24 r10 {{Photo.. Ales Borut Ivanko $dreamstime 24892014}}.jpg
 Shengen visa [visa] ## qrop l13 r12 {{Photo.. Natalia Rumyantseva $dreamstime 17459484}}.jpg
 >>> ../datae\photo_dreamstime\world/sites
 Hagia Sophia, Istanbul [Hagia Sophia][Great Church] {{Photo.. Kasto80 $dreamstime 33050100}}.jpg
@@ -44485,6 +44822,9 @@ pentakis dodecahedron virtual slide-together [slide-together][pentakis dodecahed
 thirty interweaved hexagons [interweaved][interweave] ## qrop l13 r12.jpg
 Death of Ophelia [relief@art] ## qrop l22 r11 ## date 1881 {{Sarah Bernhardt}}.jpg
 Desk ornament featuring an armillary sphere and Edison bulbs [kinetic art][armilary] ## qrop qt.jpg
+>>> ../datae\sculpture/Dubois {{Paul Dubois}}
+Musée d'Orsay [Narcissus@myth] ## qrop t12 b32 ### 1.jpg
+Musée d'Orsay [_Narcissus@myth] ## qrop t16 b9 ### 2.jpg
 electromagnetic gyroscope [kinetic art] ## qrop t11 b14 {{Radu Drăgan}}.jpg
 >>> ../datae\sculpture/Falconet {{Étienne-Maurice Falconet}}
 Biscuit porcelain figure of {Leda and the Swan} [Leda] ## date 1764-66.jpg
@@ -44502,7 +44842,7 @@ Water Carriers [carriers] ## date 1925.jpg
 gilded poster [artwork] ## qrop q {{Displate}}.jpg
 hobo nickel [carved].jpg
 >>> ../datae\sculpture/Kessels {{Mathieu Kessels}}
-Discobolus [discobolus][[discus thrower][athlete] ## date 1828 ## qrop t15 b19.jpg
+Discobolus [discobolus][discus thrower][athlete] ## date 1828 ## qrop t15 b19.jpg
 _Mars and _Cupid [Mars@myth][Ares@myth] ## date 1820s ## qrop l1 t25 b9.jpg
 >>> ../datae\sculpture/Losvizzero {{Franco Losvizzero}}
 Dindolo [mechanical sculpture] ## qrop l21 r4.jpg

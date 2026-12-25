@@ -1,10 +1,5 @@
 meteorology
 
-scattered clouds
-broken clouds
-overcast sky
-sky obscured
-
 ---
 precipitation /// Latin
 hail storm||hailstorm
@@ -16,9 +11,6 @@ mercury barometer
 
 ---
 cirrus clouds
-stratocumulus clouds
-altocumulus clouds
-towering cumulus %% cumulus congestus cloud
 cumulonimbus cloud
 anvil cloud %% cumulonimbus incus
 mammatus clouds

@@ -1,22 +1,40 @@
 sounds
 
-: figure skater: double lutz jump # SOUND
-: roller skating: coasting by # SOUND
+: canoe: lauch from shore # SOUND
+: lift canoe, dump water out # SOUND
 
-: baseball: batter walking up to bat bouncing metal bat to ground # SOUND
-: basketball: backboard rim hit, shoot, hoop swish, bounce # SOUND
-: basketball: chant, stomps, cheer # SOUND
-: football crowd: agitated callouts and taunts # SOUND
-: football crowd: concerned rumbling # SOUND
+: boxing gloves hitting hand held pads # SOUND
+: boxing: exercise & workouts # SOUND
 
-: ping pong... smashes # SOUND
-: ping pong: short rally # SOUND
-: golf: putt # SOUND
-: golf: putt ball into cup # SOUND
+: basketball chants: airball # SOUND
+: soccer, coaching, pep talk # SOUND
 
-: ball that rolls off the lane into the gutter # SOUND
-: bowling: gutter ball # SOUND
+: ice hockey: slap shot hitting post # SOUND
+: ice hockey: body check # SOUND
+: ice hockey: bodycheck into boards # SOUND
+: ice hockey: wrister # SOUND
 
-: ice hockey arena buzzer # SOUND
-: skater: dig in # SOUND
+: figure skater: single axel jump # SOUND
+: figure skater: single loop jump # SOUND
+
+: swimming: butterfly stroke # SOUND
+: swimming: freestyle stroke # SOUND
+
+: gymnastics: run and vault over horse # SOUND
+: jog away lethargic # SOUND
+: trampoline: short bounces # SOUND
+
+: badminton: shuttlecock slam # SOUND
+: badminton: soft shuttlecock return # SOUND
+
+: sit up bench: adjust height # SOUND
+: weightlifting: weights put on bar, snatch # SOUND
+
+: Formula 4 racing: car approaching slow, increase throttle and pass by # SOUND
+: Indy race car: decelerating hard at end of straightaway # SOUND
+
+===
+
+: card flip over, grab and slide # SOUND
+: playing cards: shuffling # SOUND
 

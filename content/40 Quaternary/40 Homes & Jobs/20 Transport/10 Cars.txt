@@ -4,14 +4,9 @@ milk cooling tank
 
 bonnet\\hood @ car
 wing mirror\\side-view mirror # sic! /// , ~ side mirror
----
-car door handle
-suicide door
 
----
-hood ornament
-badge @ car
-mascot @ car
+car door handle
+
 logo @ car
 emblem @ car
 
@@ -20,30 +15,13 @@ spotlights @ car
 parking light || park light {Am.}
 sidelight @ car
 
-bodystyle
-bodywork @ car
-paintwork @ car
-
----
-windscreen\\windshield
-windscreen wiper\\windshield wiper
-
 ===
 
 brake and throttle
-clutch, brake and throttle
 
 gas cap//fuel cap
-fuel door//gas lid
-fuel filler flap
-fuel filler cap
 
 dashboard @ car
-parking brake lever
-power seat control
-
-window crank
-power window switch
 
 spare tyre\\spare tire
 
@@ -51,8 +29,6 @@ snow chains
 oversize load
 
 ===
-
-troubleshooting @ car
 
 chrome-plated || chromium-plated %% {adjective}
 

@@ -6,16 +6,17 @@ turf @ grass      = дёрн, ~ не только торф                     #
 list              = список, перечень %% ''не'' лист            # F
 
 ***
-button @ device   = кнопка
-button @ fastener = пуговица
+button @ device   = кнопка                                     # F
+button @ fastener = пуговица                                   # F
 button @ bud      = редко: бутон                               # Q /// молодой гриб и др.
 bud @ flower      = бутон                                      # T
 
 ***
-basin @ home      = таз, чаша, ~ раковина
-basin @ water     = водоём, бухта
+basin @ home      = таз, чаша, ~ раковина                      # F
+basin @ water     = водоём, бухта                              # F
 basin @ river     = бассейн реки %% ''но не'' плавательный бассейн # Q
 [swimming] pool   = плавательный бассейн                       # T
+
 
 
 

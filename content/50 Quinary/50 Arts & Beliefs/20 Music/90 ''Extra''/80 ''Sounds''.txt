@@ -1,12 +1,15 @@
 sounds
 
+: strong vocal groove # SOUND
+: guiro, single scrape # SOUND
+: electric guitar: fade in and sustain # SOUND
+
+: 167 BPM # SOUND
+: 60 BPM # SOUND
+: change-ringing # SOUND
+
 : glockenspiel: single note # SOUND
 : glockenspiel: tumble down # SOUND
-: orotund seventh chord # SOUND
-
-: strumming spanish guitar tag # SOUND
-: acoustic guitar: two chord strumming accent # SOUND
-: electric guitar: bass note and chord strum accent # SOUND
 
 : bells chime: somber melody # SOUND
 : somber spanish guitar tag # SOUND
@@ -14,15 +17,4 @@ sounds
 : drums into heavy rock with whammy guitar trail # SOUND
 : drums into whammy guitar # SOUND
 : whammy orchestra hit # SOUND
-
-: country blues segue # SOUND
-: funk segue # SOUND
-
-: gamelan ethnic drums # SOUND
-: hard rock, thrash # SOUND
-: plunger mute, trombone # SOUND
-: synthesizer pad swell # SOUND
-
-: funky bass lick # SOUND
-: pick slide # SOUND
 

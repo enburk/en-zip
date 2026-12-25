@@ -1,19 +1,6 @@
 computers
 
 ---
-fetch
-: Fetch me my gloves this moment!
-prefetch                   = to load data in anticipation of their need
-fetching @ attractive %% {adjective} = attractive, ~ pleasant to regard
-far-fetched
-: far-fetched is an adjective meaning strained or improbable or going far afield from a topic
-
-: You cannot teach beginners top-down programming, because they don't know which end is up. %% C A R Hoare
-: Multithreading is just one damn thing after, before, or simultaneous with another. %% Andrei Alexandrescu
-
-: The popular computer operating system Unix was case-sensitive
-
----
 err                        = to make a mistake
 : To err is human, to forgive divine.
 : To err is human but to really foul things up requires a computer.
@@ -40,12 +27,12 @@ spinning pinwheel//spinning beach ball
 
 ===
 
-: CYBERCHONDRIA (dictionary)
-
-: This problem is fairly rare and confined to punctuation symbols for English /// krakozyabry
-
 : The threat of automation, of course, is an ongoing concern
 
 : The oldest version of the Jargon File that's been recovered
 
-: The way to ask yes/no questions in LISP is to add -P to the end of a statement
+: The popular computer operating system Unix was case-sensitive
+
+: You cannot teach beginners top-down programming, because they don't know which end is up. %% C A R Hoare
+: Multithreading is just one damn thing after, before, or simultaneous with another. %% Andrei Alexandrescu
+
